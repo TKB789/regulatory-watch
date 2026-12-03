@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T07:32:13.233368+00:00",
+  "generated_at": "2026-12-03T09:46:13.127049+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 0,
+  "new_this_run": 8,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
@@ -41,7 +41,7 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-02T07:24:40.270367+00:00",
+      "last_attempt": "2026-12-03T09:38:40.701352+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -51,7 +51,7 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-02T07:24:40.270367+00:00",
+      "last_attempt": "2026-12-03T09:38:40.701352+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -61,7 +61,7 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-02T07:24:40.270367+00:00",
+      "last_attempt": "2026-12-03T09:38:40.701352+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-02T07:24:40.270367+00:00",
-      "last_success": "2026-12-02T07:24:40.270367+00:00",
+      "last_attempt": "2026-12-03T09:38:40.701352+00:00",
+      "last_success": "2026-12-03T09:38:40.701352+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-02T07:24:40.270367+00:00",
+      "last_attempt": "2026-12-03T09:38:40.701352+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-02T07:24:40.270367+00:00",
+      "last_attempt": "2026-12-03T09:38:40.701352+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-02T07:24:40.270367+00:00",
-      "last_success": "2026-12-02T07:24:40.270367+00:00",
+      "last_attempt": "2026-12-03T09:38:40.701352+00:00",
+      "last_success": "2026-12-03T09:38:40.701352+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-02T07:24:40.270367+00:00",
-      "last_success": "2026-12-02T07:24:40.270367+00:00",
+      "last_attempt": "2026-12-03T09:38:40.701352+00:00",
+      "last_success": "2026-12-03T09:38:40.701352+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-02T07:24:40.270367+00:00",
-      "last_success": "2026-12-02T07:24:40.270367+00:00",
+      "last_attempt": "2026-12-03T09:38:40.701352+00:00",
+      "last_success": "2026-12-03T09:38:40.701352+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-02T07:24:40.270367+00:00",
+      "last_attempt": "2026-12-03T09:38:40.701352+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-02T07:24:40.270367+00:00",
-      "last_success": "2026-12-02T07:24:40.270367+00:00",
+      "last_attempt": "2026-12-03T09:38:40.701352+00:00",
+      "last_success": "2026-12-03T09:38:40.701352+00:00",
       "items_fetched": 6,
       "last_success_item_count": 6
     },
@@ -145,13 +145,157 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-02T07:24:40.270367+00:00",
+      "last_attempt": "2026-12-03T09:38:40.701352+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-02T07:24:40.270367+00:00",
+      "last_success": "2026-12-03T09:38:40.701352+00:00",
       "items_fetched": 0
     }
   ],
   "items": [
+    {
+      "title": "Transparency data: Medicines and Healthcare products Regulatory Agency GPC spending over £500: 2026-27",
+      "summary": "HRA transactions over £500 made using the government procurement card (GPC).",
+      "link": "https://www.gov.uk/government/publications/medicines-and-healthcare-products-regulatory-agency-gpc-spending-over-500-2026-27",
+      "published": "2026-12-02T17:40:45+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Access, new active substance and biosimilar work sharing initiatives",
+      "summary": "Information on applying for New Active Substance Work Sharing Initiative (NASWSI) and Biosimilar Work Sharing Initiative (BSWSI) assessments and list of approved products.",
+      "link": "https://www.gov.uk/guidance/access-new-active-substance-nas-work-sharing-initiative",
+      "published": "2026-12-02T17:29:06+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Hemodialysis Blood Tubing Set",
+      "summary": "An investigation of customer complaints determined that there is the potential for blood leakage at bonded tubing joints along the pump segment with most reported leakage involving the heparin line bonded joint.&nbsp;",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/hemodialysis-blood-tubing-set",
+      "published": "2026-12-02T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "RotaFlow Console",
+      "summary": "During internal validation of new replacement batteries, MCP identified an issue on the RotaFlow console. This issue can cause the device to stop battery charging after the battery operation mode has been utilized. Further investigation identified a software problem as root cause. Because of this, all devices on the market are considered affected by this issue.",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/rotaflow-console",
+      "published": "2026-12-02T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "Field Safety Notices: 23 to 27 November 2026",
+      "summary": "List of Field Safety Notices from 23 to 27 November 2026.",
+      "link": "https://www.gov.uk/drug-device-alerts/field-safety-notices-23-to-27-november-2026",
+      "published": "2026-12-02T10:54:25+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "recall",
+      "feed_id": "uk-alerts",
+      "feed_label": "UK Drug & Device Alerts",
+      "source": "UK Drug & Medical Device Alerts"
+    },
+    {
+      "title": "Guidance: COVID-19 test validation approved products",
+      "summary": "Find out which COVID-19 test products have been approved.",
+      "link": "https://www.gov.uk/government/publications/covid-19-test-validation-approved-products",
+      "published": "2026-12-02T09:20:13+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Are you accidentally doubling up on your cold and flu medicines?",
+      "summary": "UK medicines regulator suggests it’s time for a medicine cabinet check.",
+      "link": "https://www.gov.uk/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
+      "published": "2026-12-02T09:00:01+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Medical Devices; Cardiovascular Devices; Classification of the Temporary Coil Embolization Assist Device for Peripheral Vascular Use",
+      "summary": "The Food and Drug Administration (FDA) is classifying the temporary coil embolization assist device for peripheral vascular use into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the temporary coil embolization assist device for peripheral vascular use. We are taking this action because we have determined that classifying the device into class II will provide a…",
+      "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24395/medical-devices-cardiovascular-devices-classification-of-the-temporary-coil-embolization-assist",
+      "published": "2026-12-02T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Katelyn May Grummel: Final Debarment Order",
+      "summary": "The Food and Drug Administration (FDA or the Agency) is issuing an order under the Federal Food, Drug, and Cosmetic Act (FD&amp;C Act) debarring Katelyn May Grummel for a period of 5 years from importing or offering for import any drug into the United States. FDA bases this order on a finding that Ms. Grummel engaged in a pattern of importing or offering for import misbranded drugs (i.e., in an amount, frequency, or dosage that is inconsistent with her personal or household use) that are not…",
+      "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24394/katelyn-may-grummel-final-debarment-order",
+      "published": "2026-12-02T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Medical Devices; Exemption From Premarket Notification: Sunlamp Products Using Light-Emitting Diode (LED) Ultraviolet Light Sources for Aesthetic Tanning",
+      "summary": "The Food and Drug Administration (FDA) is announcing that it has received a petition requesting partial exemption from the premarket notification requirements for certain sunlamp products. Specifically, the petition requests exemption from the premarket notification requirements for sunlamp products that, among other things, &quot;[e]mit[ ] radiation only from light-emitting diode (LED) sources&quot; and are &quot;intended solely for supervised aesthetic tanning of adults in a tanning…",
+      "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24393/medical-devices-exemption-from-premarket-notification-sunlamp-products-using-light-emitting-diode",
+      "published": "2026-12-02T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Recommendations for Testing Blood Donations for Human T-Lymphotropic Viruses I and II; Draft Guidance for Industry; Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft document titled &quot;Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II.&quot; The draft guidance document provides FDA's revised recommendations for testing blood and blood component donations for human T-lymphotropic virus, types I and II (collectively referred to as HTLV) to reduce the risk of transfusion-transmitted HTLV. Specifically, FDA has found that one-time…",
+      "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24392/recommendations-for-testing-blood-donations-for-human-t-lymphotropic-viruses-i-and-ii-draft-guidance",
+      "published": "2026-12-02T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Medical Devices; Radiology Devices; Classification of the Radiology Software for Opportunistic Evaluation of Low Bone Mineral Density",
+      "summary": "The Food and Drug Administration (FDA) is classifying the radiology software for opportunistic evaluation of low bone mineral density into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the radiology software for opportunistic evaluation of low bone mineral density. We are taking this action because we have determined that classifying the device into class II will…",
+      "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24391/medical-devices-radiology-devices-classification-of-the-radiology-software-for-opportunistic",
+      "published": "2026-12-02T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
     {
       "title": "Decision: Orphan registered medicinal products",
       "summary": "A list of authorised orphan medicinal products registered by the UK licensing authority.",
@@ -1279,18 +1423,6 @@
       "feed_id": "hc-recalls",
       "feed_label": "Health Canada Recalls",
       "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Guidance: COVID-19 test validation approved products",
-      "summary": "Find out which COVID-19 test products have been approved.",
-      "link": "https://www.gov.uk/government/publications/covid-19-test-validation-approved-products",
-      "published": "2026-11-18T11:59:14+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
     },
     {
       "title": "New MHRA service to support medicines innovation and strengthen UK manufacturing",
@@ -2901,18 +3033,6 @@
       "source": "EMA News & Press Releases"
     },
     {
-      "title": "RotaFlow Console",
-      "summary": "During internal validation of new replacement batteries, MCP identified an issue on the RotaFlow console. This issue can cause the device to stop battery charging after the battery operation mode has been utilized. Further investigation identified a software problem as root cause. Because of this, all devices on the market are considered affected by this issue.",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/rotaflow-console",
-      "published": "2026-10-29T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
       "title": "OptiCross Intravascular Ultrasond Imagine Catheters",
       "summary": "Boston Scientific is providing this advisory regarding the OptiCross™ family of intravascular ultrasound (IVUs) imaging catheters to communicate an update to the flushing instructions, reinforce device preparation and air-management practices, and inform users of upcoming updates to the Instructions For Use (IFU). This advisory applies only to the products listed in attachment 1 from the customer letter.",
       "link": "https://recalls-rappels.canada.ca/en/alert-recall/opticross-intravascular-ultrasond-imagine-catheters",
@@ -3151,18 +3271,6 @@
       "feed_id": "fda-recalls",
       "feed_label": "FDA Recalls",
       "source": "FDA Recalls"
-    },
-    {
-      "title": "Access, new active substance and biosimilar work sharing initiatives",
-      "summary": "Information on applying for New Active Substance Work Sharing Initiative (NASWSI) and Biosimilar Work Sharing Initiative (BSWSI) assessments and list of approved products.",
-      "link": "https://www.gov.uk/guidance/access-new-active-substance-nas-work-sharing-initiative",
-      "published": "2026-10-27T17:57:40+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
     },
     {
       "title": "HAIFA SMOKED FISH Recalls Cold Smoked Sprats Due to Potential Health Risk",
@@ -5287,18 +5395,6 @@
       "feed_id": "eu-health",
       "feed_label": "EMA News",
       "source": "EMA News & Press Releases"
-    },
-    {
-      "title": "Transparency data: Medicines and Healthcare products Regulatory Agency GPC spending over £500: 2026-27",
-      "summary": "HRA transactions over £500 made using the government procurement card (GPC).",
-      "link": "https://www.gov.uk/government/publications/medicines-and-healthcare-products-regulatory-agency-gpc-spending-over-500-2026-27",
-      "published": "2026-09-30T08:22:20+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
     },
     {
       "title": "Guidance: Magnetic resonance imaging equipment in clinical use: safety guidelines",
@@ -12055,102 +12151,6 @@
       "feed_id": "federal-register",
       "feed_label": "Federal Register",
       "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Meeting highlights from the Committee for Veterinary Medicinal Products (CVMP) 16-18 June 2026",
-      "summary": "CVMP opinions on veterinary medicinal productsThe Committee adopted a negative opinion for a marketing authorisation for Scovella&nbsp;(velagliflozin), a product classified as…",
-      "link": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-veterinary-medicinal-products-cvmp-16-18-june-2026",
-      "published": "2026-06-19T13:30:00+00:00",
-      "agency": "EMA",
-      "region": "European Union",
-      "category": "guidance",
-      "feed_id": "eu-health",
-      "feed_label": "EMA News",
-      "source": "EMA News & Press Releases"
-    },
-    {
-      "title": "BD MaxPlus ™ Connector Minibore Extension Set",
-      "summary": "BD has identified a mechanical issue with internal sterilization equipment resulting in potential under dosing of product during processing, which may have resulted in product not being sterilized correctly.&nbsp;",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/bd-maxplus-tm-connector-minibore-extension-set",
-      "published": "2026-06-19T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "FARADRIVE™ Steerable Sheath",
-      "summary": "Boston Scientific is communicating to customers of a forthcoming update to the FARADRIVE™ Steerable Sheath Instructions for Use (IFU).Air embolism is a known procedural risk associated with left atrial ablation procedures utilizing transseptal sheaths and catheter exchanges and is addressed within the device labeling. Boston Scientific continuously monitors product performance and customer feedback as part of its quality system and ongoing product improvement activities. Ongoing product…",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/faradrivetm-steerable-sheath",
-      "published": "2026-06-19T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Update on the PATHWAYS clinical trial",
-      "summary": "As with all clinical trials, the MHRA’s top priority is the safety and wellbeing of the trial participants.",
-      "link": "https://www.gov.uk/government/news/update-on-the-pathways-clinical-trial",
-      "published": "2026-06-19T08:30:02+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "MorningStar Farms Voluntarily Recalling Two Varieties Due to Possible Plastic Presence",
-      "summary": "CHICAGO, June 18, 2026 – MORNINGSTAR FARMS is voluntarily recalling two varieties of products in the U.S., Puerto Rico and Costa Rica because of possible plastic pieces in the food. Recalled varieties are: MORNINGSTAR FARMS Buffalo Chik’n Nuggets (10.5 oz) and MORNINGSTAR FARMS Hot &amp; Spicy Sausage",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/morningstar-farms-voluntarily-recalling-two-varieties-due-possible-plastic-presence",
-      "published": "2026-06-18T23:08:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-recalls",
-      "feed_label": "FDA Recalls",
-      "source": "FDA Recalls"
-    },
-    {
-      "title": "Clover Hill Dairy Expands Recall to Include All Clover Hill Dairy Brand Cheese Due to Possible Health Risk",
-      "summary": "June 18, 2026 - Clover Hill Dairy of Mechanicsville, Maryland is expanding their recall to include all Clover Hill Dairy brand cheese because it has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, f",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/clover-hill-dairy-expands-recall-include-all-clover-hill-dairy-brand-cheese-due-possible-health-risk",
-      "published": "2026-06-18T16:38:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-recalls",
-      "feed_label": "FDA Recalls",
-      "source": "FDA Recalls"
-    },
-    {
-      "title": "Warning on promoting newly licensed prescription-only medicines and unlicensed medicines for weight management",
-      "summary": "The MHRA, Advertising Standards Authority, and the General Pharmaceutical Council have issued a warning to businesses seeking to promote newly authorised medicines, as well as those that do not yet have a marketing authorisation.",
-      "link": "https://www.gov.uk/government/news/warning-on-promoting-newly-licensed-prescription-only-medicines-and-unlicensed-medicines-for-weight-management",
-      "published": "2026-06-18T12:25:09+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Atellica CH Enzymatic Hemoglobin A1c (A1c_E) assay",
-      "summary": "Siemens Healthineers has confirmed, through internal investigation of customer complaints, the potential for intermittent well-to-well bias affecting the A1c_E/A1c_H assay when used on the Atellica CH and Atellica CI systems. This observed bias does not affect every A1c_E reagent lot or reagent pack. However, affected wells cannot currently be identified prospectively, therefore all in-date lots are considered potentially impacted until further notice. Under certain circumstances, this issue…",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/atellica-ch-enzymatic-hemoglobin-a1c-a1ce-assay",
-      "published": "2026-06-18T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
     }
   ]
 }
