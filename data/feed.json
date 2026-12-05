@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-05T00:30:37.233852+00:00",
+  "generated_at": "2026-12-05T10:06:37.374185+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 3,
+  "new_this_run": 4,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
       "name": "FDA Recalls",
-      "reason": "HTTP 401: Unauthorized"
+      "reason": "HTTP 404: Not Found"
     },
     {
       "name": "FDA MedWatch Safety Alerts",
-      "reason": "HTTP 401: Unauthorized"
+      "reason": "HTTP 404: Not Found"
     },
     {
       "name": "FDA Press Announcements",
-      "reason": "HTTP 401: Unauthorized"
+      "reason": "HTTP 404: Not Found"
     },
     {
       "name": "IMDRF Working Groups",
@@ -41,8 +41,8 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-05T00:23:53.521416+00:00",
-      "last_attempt_reason": "HTTP 401: Unauthorized",
+      "last_attempt": "2026-12-05T09:59:04.289037+00:00",
+      "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
       "last_success_item_count": 20
@@ -51,8 +51,8 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-05T00:23:53.521416+00:00",
-      "last_attempt_reason": "HTTP 401: Unauthorized",
+      "last_attempt": "2026-12-05T09:59:04.289037+00:00",
+      "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
       "last_success_item_count": 20
@@ -61,8 +61,8 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-05T00:23:53.521416+00:00",
-      "last_attempt_reason": "HTTP 401: Unauthorized",
+      "last_attempt": "2026-12-05T09:59:04.289037+00:00",
+      "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
       "last_success_item_count": 20
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-05T00:23:53.521416+00:00",
-      "last_success": "2026-12-05T00:23:53.521416+00:00",
+      "last_attempt": "2026-12-05T09:59:04.289037+00:00",
+      "last_success": "2026-12-05T09:59:04.289037+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-05T00:23:53.521416+00:00",
+      "last_attempt": "2026-12-05T09:59:04.289037+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-05T00:23:53.521416+00:00",
+      "last_attempt": "2026-12-05T09:59:04.289037+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-05T00:23:53.521416+00:00",
-      "last_success": "2026-12-05T00:23:53.521416+00:00",
+      "last_attempt": "2026-12-05T09:59:04.289037+00:00",
+      "last_success": "2026-12-05T09:59:04.289037+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-05T00:23:53.521416+00:00",
-      "last_success": "2026-12-05T00:23:53.521416+00:00",
+      "last_attempt": "2026-12-05T09:59:04.289037+00:00",
+      "last_success": "2026-12-05T09:59:04.289037+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-05T00:23:53.521416+00:00",
-      "last_success": "2026-12-05T00:23:53.521416+00:00",
+      "last_attempt": "2026-12-05T09:59:04.289037+00:00",
+      "last_success": "2026-12-05T09:59:04.289037+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-05T00:23:53.521416+00:00",
+      "last_attempt": "2026-12-05T09:59:04.289037+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-05T00:23:53.521416+00:00",
-      "last_success": "2026-12-05T00:23:53.521416+00:00",
+      "last_attempt": "2026-12-05T09:59:04.289037+00:00",
+      "last_success": "2026-12-05T09:59:04.289037+00:00",
       "items_fetched": 8,
       "last_success_item_count": 8
     },
@@ -145,13 +145,49 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-05T00:23:53.521416+00:00",
+      "last_attempt": "2026-12-05T09:59:04.289037+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-05T00:23:53.521416+00:00",
+      "last_success": "2026-12-05T09:59:04.289037+00:00",
       "items_fetched": 0
     }
   ],
   "items": [
+    {
+      "title": "Providing Submissions in Electronic Format-Postmarketing Safety Reports (Revised); Draft Guidance for Industry; Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry titled &quot;Providing Submissions in Electronic Format--Postmarketing Safety Reports (Revised).&quot; This draft revises the final guidance, which was issued in April 2022, and is intended to provide general information pertaining to electronic submission of postmarketing safety reports (individual case safety reports (ICSRs), attachments to ICSRs (ICSR attachments)), and other…",
+      "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24752/providing-submissions-in-electronic-format-postmarketing-safety-reports-revised-draft-guidance-for",
+      "published": "2026-12-07T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Compliance Policy for Registration and Product Listing for Owners and Operators of Domestic Tobacco Product Establishments; Guidance for Industry; Availability",
+      "summary": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a final guidance for industry titled &quot;Compliance Policy for Registration and Product Listing for Owners and Operators of Domestic Tobacco Product Establishments.&quot; This guidance document is intended to assist owners and operators of domestic tobacco product establishments with the registration and product listing submissions required by the Food, Drug, and Cosmetic Act (FD&amp;C Act). This…",
+      "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24746/compliance-policy-for-registration-and-product-listing-for-owners-and-operators-of-domestic-tobacco",
+      "published": "2026-12-07T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Donald Nchamukong: Final Debarment Order",
+      "summary": "The Food and Drug Administration (FDA or the Agency) is issuing an order under the Federal Food, Drug, and Cosmetic Act (FD&amp;C Act) debarring Donald Nchamukong for a period of 5 years from importing or offering for import any drug into the United States. FDA bases this order on a finding that Mr. Nchamukong was convicted of one felony count under Federal law for conspiracy to smuggle goods into the United States, to commit loan fraud, and to distribute controlled substances. The factual…",
+      "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24727/donald-nchamukong-final-debarment-order",
+      "published": "2026-12-07T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
     {
       "title": "EMA welcomes publication of new EU pharmaceutical legislation",
       "summary": "EMA welcomes the publication of the new European Union (EU) pharmaceutical legislation (NPL), concluding the legislative process of what is the most significant reform of the…, Today marks the beginning of an exciting new chapter for medicines regulation in Europe. The legislation provides a more agile and patient-centred regulatory framework…, The legislation will modernise how medicines are developed, authorised and made available to patients across the EU. It will simplify structures and…",
@@ -287,6 +323,30 @@
     {
       "title": "Medline SparkleFresh Denture Adhesive Cream",
       "summary": "All unexpired lots of Medline SparkleFresh Denture Adhesive (MDS136408) have been recalled due to a potential for microbial contamination. Use of a contaminated product may result in exposure to microorganisms leading to infections and require medical intervention, such as antibiotic. Customers have been advised to destroy the recalled component.&nbsp;",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream",
+      "published": "2026-12-04T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "ComposiTCP Double Loaded Suture Anchors",
+      "summary": "Zimmer Biomet Canada on behalf of S.B.M. SAS is conducting a recall for ComposiTCP Double Loaded Suture Anchor. The issue is related to a potential risk associated with certain lots of medical devices used for rotator cuff repair. A suspected presence of sharp edges has been identified on the screwdriver onto which the implant is pre-mounted.&nbsp;This nonconformity could result in:&nbsp;• A risk of suture breakage during implant placement,• An increase in operating time,&nbsp;• A disruption…",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors",
+      "published": "2026-12-04T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "Medline SparkleFresh Denture Adhesive Cream",
+      "summary": "All unexpired lots of Medline SparkleFresh Denture Adhesive (MDS136408) have been recalled due to a potential for microbial contamination. Use of a contaminated product may result in exposure to microorganisms leading to infections and require medical intervention, such as antibiotic. Customers have been advised to destroy the recalled component.&nbsp;",
       "link": "http://rsams-drupal-nginx/en/alert-recall/medline-sparklefresh-denture-adhesive-cream",
       "published": "2026-12-04T12:00:00+00:00",
       "agency": "HC",
@@ -300,18 +360,6 @@
       "title": "ComposiTCP Double Loaded Suture Anchors",
       "summary": "Zimmer Biomet Canada on behalf of S.B.M. SAS is conducting a recall for ComposiTCP Double Loaded Suture Anchor. The issue is related to a potential risk associated with certain lots of medical devices used for rotator cuff repair. A suspected presence of sharp edges has been identified on the screwdriver onto which the implant is pre-mounted.&nbsp;This nonconformity could result in:&nbsp;• A risk of suture breakage during implant placement,• An increase in operating time,&nbsp;• A disruption…",
       "link": "http://rsams-drupal-nginx/en/alert-recall/compositcp-double-loaded-suture-anchors",
-      "published": "2026-12-04T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "ComposiTCP Double Loaded Suture Anchors",
-      "summary": "Zimmer Biomet Canada on behalf of S.B.M. SAS is conducting a recall for ComposiTCP Double Loaded Suture Anchor. The issue is related to a potential risk associated with certain lots of medical devices used for rotator cuff repair. A suspected presence of sharp edges has been identified on the screwdriver onto which the implant is pre-mounted.&nbsp;This nonconformity could result in:&nbsp;• A risk of suture breakage during implant placement,• An increase in operating time,&nbsp;• A disruption…",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors",
       "published": "2026-12-04T12:00:00+00:00",
       "agency": "HC",
       "region": "Canada",
@@ -443,7 +491,7 @@
     {
       "title": "Eufy Smart Sock",
       "summary": "Over a period of use, the sensor's rear cover may separate from the front casing, which could ultimately lead to the complete detachment of the rear cover. The detached component may subsequently become accessible to and be handled by the infant.&nbsp;",
-      "link": "http://rsams-drupal-nginx/en/alert-recall/eufy-smart-sock",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/eufy-smart-sock",
       "published": "2026-12-03T12:00:00+00:00",
       "agency": "HC",
       "region": "Canada",
@@ -455,7 +503,7 @@
     {
       "title": "Eufy Smart Sock",
       "summary": "Over a period of use, the sensor's rear cover may separate from the front casing, which could ultimately lead to the complete detachment of the rear cover. The detached component may subsequently become accessible to and be handled by the infant.&nbsp;",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/eufy-smart-sock",
+      "link": "http://rsams-drupal-nginx/en/alert-recall/eufy-smart-sock",
       "published": "2026-12-03T12:00:00+00:00",
       "agency": "HC",
       "region": "Canada",
@@ -12096,54 +12144,6 @@
       "title": "International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products; Effectiveness of Anthelmintics: Specific Recommendations for Canines; Guidance for Industry; Availability",
       "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry (GFI) #111 entitled &quot;Effectiveness of Anthelmintics: Specific Recommendations for Canines.&quot; This guidance has been developed for veterinary use by the International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products (VICH). The objective of this guidance is to provide study design recommendations specific to canines…",
       "link": "https://www.federalregister.gov/documents/2026/06/24/2026-12684/international-cooperation-on-harmonisation-of-technical-requirements-for-registration-of-veterinary",
-      "published": "2026-06-24T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products; Effectiveness of Anthelmintics: Specific Recommendations for Porcines; Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry (GFI) #110 entitled &quot;Effectiveness of Anthelmintics: Specific Recommendations for Porcines.&quot; This guidance has been developed for veterinary use by the International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products (VICH). The objective of this guidance is to provide study design recommendations specific to porcines…",
-      "link": "https://www.federalregister.gov/documents/2026/06/24/2026-12683/international-cooperation-on-harmonisation-of-technical-requirements-for-registration-of-veterinary",
-      "published": "2026-06-24T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products; Effectiveness of Anthelmintics: Specific Recommendations for Equines; Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry (GFI) #109 entitled &quot;Effectiveness of Anthelmintics: Specific Recommendations for Equines.&quot; This guidance has been developed for veterinary use by the International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products (VICH). The objective of this guidance is to provide study design recommendations specific to equines…",
-      "link": "https://www.federalregister.gov/documents/2026/06/24/2026-12682/international-cooperation-on-harmonisation-of-technical-requirements-for-registration-of-veterinary",
-      "published": "2026-06-24T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products; Effectiveness of Anthelmintics: Specific Recommendations for Caprines; Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry (GFI) #97 entitled &quot;Effectiveness of Anthelmintics: Specific Recommendations for Caprines.&quot; This guidance has been developed for veterinary use by the International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products (VICH). The objective of this guidance is to provide study design recommendations specific to caprines…",
-      "link": "https://www.federalregister.gov/documents/2026/06/24/2026-12681/international-cooperation-on-harmonisation-of-technical-requirements-for-registration-of-veterinary",
-      "published": "2026-06-24T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products; Effectiveness of Anthelmintics: Specific Recommendations for Ovines; Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry (GFI) #96 entitled &quot;Effectiveness of Anthelmintics: Specific Recommendations for Ovines.&quot; This guidance has been developed for veterinary use by the International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products (VICH). The objective of this guidance is to provide study design recommendations specific to ovines that…",
-      "link": "https://www.federalregister.gov/documents/2026/06/24/2026-12680/international-cooperation-on-harmonisation-of-technical-requirements-for-registration-of-veterinary",
       "published": "2026-06-24T04:00:00+00:00",
       "agency": "FR",
       "region": "United States",
