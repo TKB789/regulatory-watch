@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T10:55:20.297166+00:00",
+  "generated_at": "2026-12-08T01:07:22.313910+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 1,
+  "new_this_run": 3,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
@@ -41,7 +41,7 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-07T10:47:48.678869+00:00",
+      "last_attempt": "2026-12-08T00:59:47.541424+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -51,7 +51,7 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-07T10:47:48.678869+00:00",
+      "last_attempt": "2026-12-08T00:59:47.541424+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -61,7 +61,7 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-07T10:47:48.678869+00:00",
+      "last_attempt": "2026-12-08T00:59:47.541424+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-07T10:47:48.678869+00:00",
-      "last_success": "2026-12-07T10:47:48.678869+00:00",
+      "last_attempt": "2026-12-08T00:59:47.541424+00:00",
+      "last_success": "2026-12-08T00:59:47.541424+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-07T10:47:48.678869+00:00",
+      "last_attempt": "2026-12-08T00:59:47.541424+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-07T10:47:48.678869+00:00",
+      "last_attempt": "2026-12-08T00:59:47.541424+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-07T10:47:48.678869+00:00",
-      "last_success": "2026-12-07T10:47:48.678869+00:00",
+      "last_attempt": "2026-12-08T00:59:47.541424+00:00",
+      "last_success": "2026-12-08T00:59:47.541424+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-07T10:47:48.678869+00:00",
-      "last_success": "2026-12-07T10:47:48.678869+00:00",
+      "last_attempt": "2026-12-08T00:59:47.541424+00:00",
+      "last_success": "2026-12-08T00:59:47.541424+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-07T10:47:48.678869+00:00",
-      "last_success": "2026-12-07T10:47:48.678869+00:00",
+      "last_attempt": "2026-12-08T00:59:47.541424+00:00",
+      "last_success": "2026-12-08T00:59:47.541424+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-07T10:47:48.678869+00:00",
+      "last_attempt": "2026-12-08T00:59:47.541424+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-07T10:47:48.678869+00:00",
-      "last_success": "2026-12-07T10:47:48.678869+00:00",
+      "last_attempt": "2026-12-08T00:59:47.541424+00:00",
+      "last_success": "2026-12-08T00:59:47.541424+00:00",
       "items_fetched": 8,
       "last_success_item_count": 8
     },
@@ -145,9 +145,9 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-07T10:47:48.678869+00:00",
+      "last_attempt": "2026-12-08T00:59:47.541424+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-07T10:47:48.678869+00:00",
+      "last_success": "2026-12-08T00:59:47.541424+00:00",
       "items_fetched": 0
     }
   ],
@@ -163,6 +163,54 @@
       "feed_id": "eu-health",
       "feed_label": "EMA News",
       "source": "EMA News & Press Releases"
+    },
+    {
+      "title": "Decision: Suspended and revoked licences and registrations for manufacturers and wholesalers of medicines and ingredients",
+      "summary": "Public list of companies in the UK who have had their licence/registration to manufacture or wholesale medicines/ingredients revoked or suspended.",
+      "link": "https://www.gov.uk/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
+      "published": "2026-12-07T14:48:09+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Statement on Drug Safety Update for progestogen containing medicines",
+      "summary": "The MHRA has issued a statement following updated safety advice for progestogen-containing medicines.",
+      "link": "https://www.gov.uk/government/news/statement-on-drug-safety-update-for-progestogen-containing-medicines",
+      "published": "2026-12-07T14:17:20+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Progestogen containing medicines: be aware of a small increased risk of meningioma with certain products",
+      "summary": "Large epidemiological studies have found a generally small increased risk of meningioma, a usually benign tumour of the meningeal tissue surrounding the brain and spinal cord, in association with some progestogen containing medicines, particularly following prolonged use for several years or at high doses.",
+      "link": "https://www.gov.uk/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products",
+      "published": "2026-12-07T14:09:28+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Class 4 Medicines Defect Notification: Dawa Limited, Metronidazole 200mg Tablets, EL(26)A/53",
+      "summary": "Dawa Limited have informed the MHRA that a small number of packs of Metronidazole 200 mg Tablets have been incorrectly packed with the Patient Information Leaflet (PIL) for Metronidazole 500 mg Tablets.",
+      "link": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-dawa-limited-metronidazole-200mg-tablets-el-26-a-slash-53",
+      "published": "2026-12-07T13:00:56+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "recall",
+      "feed_id": "uk-alerts",
+      "feed_label": "UK Drug & Device Alerts",
+      "source": "UK Drug & Medical Device Alerts"
     },
     {
       "title": "Providing Submissions in Electronic Format-Postmarketing Safety Reports (Revised); Draft Guidance for Industry; Availability",
@@ -391,18 +439,6 @@
       "feed_id": "eu-health",
       "feed_label": "EMA News",
       "source": "EMA News & Press Releases"
-    },
-    {
-      "title": "Decision: Suspended and revoked licences and registrations for manufacturers and wholesalers of medicines and ingredients",
-      "summary": "Public list of companies in the UK who have had their licence/registration to manufacture or wholesale medicines/ingredients revoked or suspended.",
-      "link": "https://www.gov.uk/government/publications/suspended-licences-for-manufacturers-and-wholesalers-of-medicines",
-      "published": "2026-12-04T10:09:46+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
     },
     {
       "title": "Decision: Orphan registered medicinal products",
@@ -12115,42 +12151,6 @@
       "feed_id": "hc-recalls",
       "feed_label": "Health Canada Recalls",
       "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Argon Medical Devices L-Cath™ PICC and Midline Catheters",
-      "summary": "Reports of leaking and/or cracking at the hub of the affected products. A cracked catheter hub on a PICC may compromise the integrity of the closed intravenous system",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/argon-medical-devices-cathtm-picc-and-midline-catheters",
-      "published": "2026-06-24T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products; Effectiveness of Anthelmintics: Specific Recommendations for Chickens-Gallus Gallus; Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry (GFI) #114 entitled &quot;Effectiveness of Anthelmintics: Specific Recommendations for Chickens--Gallus gallus.&quot; This guidance has been developed for veterinary use by the International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products (VICH). The objective of this guidance is to provide study design recommendations…",
-      "link": "https://www.federalregister.gov/documents/2026/06/24/2026-12686/international-cooperation-on-harmonisation-of-technical-requirements-for-registration-of-veterinary",
-      "published": "2026-06-24T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products; Effectiveness of Anthelmintics: Specific Recommendations for Felines; Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry (GFI) #113 entitled &quot;Effectiveness of Anthelmintics: Specific Recommendations for Felines.&quot; This guidance has been developed for veterinary use by the International Cooperation on Harmonisation of Technical Requirements for Registration of Veterinary Medicinal Products (VICH). The objective of this guidance is to provide study design recommendations specific to felines…",
-      "link": "https://www.federalregister.gov/documents/2026/06/24/2026-12685/international-cooperation-on-harmonisation-of-technical-requirements-for-registration-of-veterinary",
-      "published": "2026-06-24T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
     }
   ]
 }
