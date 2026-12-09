@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T12:45:38.454820+00:00",
+  "generated_at": "2026-12-09T00:34:30.477026+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 4,
+  "new_this_run": 5,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
@@ -41,7 +41,7 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-08T12:38:05.393695+00:00",
+      "last_attempt": "2026-12-09T00:26:56.868590+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -51,7 +51,7 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-08T12:38:05.393695+00:00",
+      "last_attempt": "2026-12-09T00:26:56.868590+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -61,7 +61,7 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-08T12:38:05.393695+00:00",
+      "last_attempt": "2026-12-09T00:26:56.868590+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-08T12:38:05.393695+00:00",
-      "last_success": "2026-12-08T12:38:05.393695+00:00",
+      "last_attempt": "2026-12-09T00:26:56.868590+00:00",
+      "last_success": "2026-12-09T00:26:56.868590+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-08T12:38:05.393695+00:00",
+      "last_attempt": "2026-12-09T00:26:56.868590+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-08T12:38:05.393695+00:00",
+      "last_attempt": "2026-12-09T00:26:56.868590+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-08T12:38:05.393695+00:00",
-      "last_success": "2026-12-08T12:38:05.393695+00:00",
+      "last_attempt": "2026-12-09T00:26:56.868590+00:00",
+      "last_success": "2026-12-09T00:26:56.868590+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-08T12:38:05.393695+00:00",
-      "last_success": "2026-12-08T12:38:05.393695+00:00",
+      "last_attempt": "2026-12-09T00:26:56.868590+00:00",
+      "last_success": "2026-12-09T00:26:56.868590+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-08T12:38:05.393695+00:00",
-      "last_success": "2026-12-08T12:38:05.393695+00:00",
+      "last_attempt": "2026-12-09T00:26:56.868590+00:00",
+      "last_success": "2026-12-09T00:26:56.868590+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-08T12:38:05.393695+00:00",
+      "last_attempt": "2026-12-09T00:26:56.868590+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-08T12:38:05.393695+00:00",
-      "last_success": "2026-12-08T12:38:05.393695+00:00",
+      "last_attempt": "2026-12-09T00:26:56.868590+00:00",
+      "last_success": "2026-12-09T00:26:56.868590+00:00",
       "items_fetched": 8,
       "last_success_item_count": 8
     },
@@ -145,13 +145,49 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-08T12:38:05.393695+00:00",
+      "last_attempt": "2026-12-09T00:26:56.868590+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-08T12:38:05.393695+00:00",
+      "last_success": "2026-12-09T00:26:56.868590+00:00",
       "items_fetched": 0
     }
   ],
   "items": [
+    {
+      "title": "Decision: Orphan registered medicinal products",
+      "summary": "A list of authorised orphan medicinal products registered by the UK licensing authority.",
+      "link": "https://www.gov.uk/government/publications/orphan-registered-medicinal-products",
+      "published": "2026-12-08T16:06:09+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Field Safety Notices: 30 November to 4 December 2026",
+      "summary": "List of Field Safety Notices from 30 November to 4 December 2026.",
+      "link": "https://www.gov.uk/drug-device-alerts/field-safety-notices-30-november-to-4-december-2026",
+      "published": "2026-12-08T16:05:59+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "recall",
+      "feed_id": "uk-alerts",
+      "feed_label": "UK Drug & Device Alerts",
+      "source": "UK Drug & Medical Device Alerts"
+    },
+    {
+      "title": "Safe use of insulin pumps: important steps to prevent over- and under-infusion of insulin (DSI/2026/016)",
+      "summary": "The MHRA has received reports of serious harm following unintended over- and under-infusion of insulin associated with priming issues, blockages and insulin leakages. In certain circumstances, alerts may not be triggered.",
+      "link": "https://www.gov.uk/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016",
+      "published": "2026-12-08T13:59:54+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "recall",
+      "feed_id": "uk-alerts",
+      "feed_label": "UK Drug & Device Alerts",
+      "source": "UK Drug & Medical Device Alerts"
+    },
     {
       "title": "New MHRA guideline on use of real world data external control arms in clinical trials",
       "summary": "MHRA has published a new guideline on the use of real-world data to form external control arms in clinical trials to support regulatory decisions.",
@@ -163,6 +199,42 @@
       "feed_id": "mhra-news",
       "feed_label": "MHRA News",
       "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Vantive PRISMAX Systems",
+      "summary": "Vantive is issuing this urgent medical device correction for PRISMAX systems because two device conditions may occur during operation and may interrupt therapy: touchscreen unresponsiveness and scale-related call service alarms. Affected devices will be corrected through installation of an updated mainboard and/or upgraded scale assemblies, as applicable.&nbsp;",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/vantive-prismax-systems",
+      "published": "2026-12-08T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "Hamilton Medical Ag Ventilator Hamilton-C6",
+      "summary": "Recall due to certain ventilators with indicated serial numbers are equipped with a blower module that is prone to reach the end of &nbsp;its service life earlier than expected.",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/hamilton-medical-ag-ventilator-hamilton-c6",
+      "published": "2026-12-08T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "Acticor 7 and Rivacor 3/5/7 ICDs and CRT-Ds",
+      "summary": "In March 2021, a subset of Biotronik ICDs and CRT-Ds was identified to be susceptible to lithium plating that may cause an increase in battery drain leading to premature battery depletion. In addition to this originally communicated advisory population, a subset of Acticor and Rivacor ICDs and CRT-Ds has demonstrated an increased likelihood of being affected by the same failure mode.",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/acticor-7-and-rivacor-357-icds-and-crt-ds",
+      "published": "2026-12-08T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
     },
     {
       "title": "Find product information about medicines",
@@ -511,18 +583,6 @@
       "feed_id": "eu-health",
       "feed_label": "EMA News",
       "source": "EMA News & Press Releases"
-    },
-    {
-      "title": "Decision: Orphan registered medicinal products",
-      "summary": "A list of authorised orphan medicinal products registered by the UK licensing authority.",
-      "link": "https://www.gov.uk/government/publications/orphan-registered-medicinal-products",
-      "published": "2026-12-04T09:18:21+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
     },
     {
       "title": "Administrative Detention of Tobacco Products",
@@ -12091,66 +12151,6 @@
       "feed_id": "federal-register",
       "feed_label": "Federal Register",
       "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Time and Extent Applications for Nonprescription Drug Products",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension of an existing collection of information, and to allow 60 days for public comment in response to the notice. This notice solicits…",
-      "link": "https://www.federalregister.gov/documents/2026/06/26/2026-12884/agency-information-collection-activities-proposed-collection-comment-request-time-and-extent",
-      "published": "2026-06-26T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "First Aid Kit Recall: North American Rescue Issues Correction for First Aid Kits Containing TRUE METRIX Devices",
-      "summary": "North American Rescue is correcting first aid kits that contain blood glucose monitors affected by Trividia’s TRUE METRIX recall",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/first-aid-kit-recall-north-american-rescue-issues-correction-first-aid-kits-containing-true-metrix",
-      "published": "2026-06-26T04:00:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "postmarket",
-      "feed_id": "fda-medwatch",
-      "feed_label": "FDA MedWatch",
-      "source": "FDA MedWatch Safety Alerts"
-    },
-    {
-      "title": "Revival Animal Health, LLC Voluntarily Recalls Canine and GM Milk Replacers Due to Low or Elevated Levels of Vitamin D",
-      "summary": "Revival Animal Health of Orange City, IA is recalling Breeder’s Edge® Foster Care® Canine, Shelter’s Choice® Canine Milk Replacers, and is expanding the current recall to include the Breeder’s Edge® Foster Care® GM (goat milk) products due to variable levels of Vitamin D resulting in either low or e",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/revival-animal-health-llc-voluntarily-recalls-canine-and-gm-milk-replacers-due-low-or-elevated",
-      "published": "2026-06-25T21:21:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-recalls",
-      "feed_label": "FDA Recalls",
-      "source": "FDA Recalls"
-    },
-    {
-      "title": "Lehi Valley Trading Company Issues Allergy Alert on Undeclared Peanuts in Chocolate Covered Raisins",
-      "summary": "June 25, 2026, Lehi Valley Trading Company of Mesa, AZ, is recalling 624 units of its 15 ounce packages of High Valley Orchard Chocolate Covered Raisins because they contain undeclared peanuts. People who have allergies to peanuts run the risk of serious or life-threatening allergic reaction if they",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/lehi-valley-trading-company-issues-allergy-alert-undeclared-peanuts-chocolate-covered-raisins",
-      "published": "2026-06-25T21:03:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-recalls",
-      "feed_label": "FDA Recalls",
-      "source": "FDA Recalls"
-    },
-    {
-      "title": "Bear Stewart LLC Issues Allergy Alert on Undeclared Soy in Bakr Brown Butter Chocolate Chunk Ready to Bake Cookie Dough",
-      "summary": "Bear Stewart LLC of Chicago, IL is voluntarily recalling a single lot of Bakr Brown Butter Chocolate Chunk Ready To Bake Cookie Dough pouches because it may contain undeclared soy. People who have an allergy or severe sensitivity to soy run the risk of serious or life-threatening allergic reaction i",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/bear-stewart-llc-issues-allergy-alert-undeclared-soy-bakr-brown-butter-chocolate-chunk-ready-bake",
-      "published": "2026-06-25T13:41:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-recalls",
-      "feed_label": "FDA Recalls",
-      "source": "FDA Recalls"
     }
   ]
 }
