@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T01:36:25.793985+00:00",
+  "generated_at": "2026-12-14T16:45:42.618694+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 0,
+  "new_this_run": 4,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
@@ -41,7 +41,7 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-14T01:28:52.218253+00:00",
+      "last_attempt": "2026-12-14T16:38:10.330177+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -51,7 +51,7 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-14T01:28:52.218253+00:00",
+      "last_attempt": "2026-12-14T16:38:10.330177+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -61,7 +61,7 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-14T01:28:52.218253+00:00",
+      "last_attempt": "2026-12-14T16:38:10.330177+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-14T01:28:52.218253+00:00",
-      "last_success": "2026-12-14T01:28:52.218253+00:00",
+      "last_attempt": "2026-12-14T16:38:10.330177+00:00",
+      "last_success": "2026-12-14T16:38:10.330177+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-14T01:28:52.218253+00:00",
+      "last_attempt": "2026-12-14T16:38:10.330177+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-14T01:28:52.218253+00:00",
+      "last_attempt": "2026-12-14T16:38:10.330177+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-14T01:28:52.218253+00:00",
-      "last_success": "2026-12-14T01:28:52.218253+00:00",
+      "last_attempt": "2026-12-14T16:38:10.330177+00:00",
+      "last_success": "2026-12-14T16:38:10.330177+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-14T01:28:52.218253+00:00",
-      "last_success": "2026-12-14T01:28:52.218253+00:00",
+      "last_attempt": "2026-12-14T16:38:10.330177+00:00",
+      "last_success": "2026-12-14T16:38:10.330177+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-14T01:28:52.218253+00:00",
-      "last_success": "2026-12-14T01:28:52.218253+00:00",
+      "last_attempt": "2026-12-14T16:38:10.330177+00:00",
+      "last_success": "2026-12-14T16:38:10.330177+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-14T01:28:52.218253+00:00",
+      "last_attempt": "2026-12-14T16:38:10.330177+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-14T01:28:52.218253+00:00",
-      "last_success": "2026-12-14T01:28:52.218253+00:00",
+      "last_attempt": "2026-12-14T16:38:10.330177+00:00",
+      "last_success": "2026-12-14T16:38:10.330177+00:00",
       "items_fetched": 11,
       "last_success_item_count": 11
     },
@@ -145,13 +145,73 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-14T01:28:52.218253+00:00",
+      "last_attempt": "2026-12-14T16:38:10.330177+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-14T01:28:52.218253+00:00",
+      "last_success": "2026-12-14T16:38:10.330177+00:00",
       "items_fetched": 0
     }
   ],
   "items": [
+    {
+      "title": "Class 2 Medicines Recall: Ennogen IP Ltd., UNIPHYLLIN 200mg prolonged release tablets, EL(26)A/54",
+      "summary": "Ennogen IP Ltd is recalling two batches of Uniphyllin 200 mg tablets, batches 10029464 and 10029465, as a precaution following stability testing that identified faster than expected drug release.",
+      "link": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54",
+      "published": "2026-12-14T13:31:10+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "recall",
+      "feed_id": "uk-alerts",
+      "feed_label": "UK Drug & Device Alerts",
+      "source": "UK Drug & Medical Device Alerts"
+    },
+    {
+      "title": "Medicines: get scientific advice from the MHRA",
+      "summary": "A summary of the types of scientific advice available at the MHRA, the process for getting advice and the fees involved.",
+      "link": "https://www.gov.uk/guidance/medicines-get-scientific-advice-from-mhra",
+      "published": "2026-12-14T11:59:09+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "UK leads world towards personalised mRNA cancer therapies with new framework",
+      "summary": "New regulatory guidance for individualised mRNA cancer immunotherapies will help to get innovative treatments to patients more quickly.",
+      "link": "https://www.gov.uk/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework",
+      "published": "2026-12-14T11:26:37+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Electronic product information (ePI) goes live: submissions start with vaccines",
+      "summary": "EMA, the Heads of Medicines Agencies (HMA) and the European Commission (EC) jointly announce the opening of voluntary submissions of electronic product information (ePI) for…, ePI will bring many public health benefits, including significantly shortening the time it takes to provide patients across the EU with updates to information about…, Today’s launch comes ahead of the phased implementation of ePI provisions under the new EU pharmaceutical legislation, expected over the coming years. The…",
+      "link": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines",
+      "published": "2026-12-14T11:00:00+00:00",
+      "agency": "EMA",
+      "region": "European Union",
+      "category": "guidance",
+      "feed_id": "eu-health",
+      "feed_label": "EMA News",
+      "source": "EMA News & Press Releases"
+    },
+    {
+      "title": "Guidance: Individualised mRNA cancer immunotherapies",
+      "summary": "Addressing some of the specific regulatory and scientific challenges posed by individualised mRNA cancer immunotherapies.",
+      "link": "https://www.gov.uk/government/publications/individualised-mrna-cancer-immunotherapies",
+      "published": "2026-12-14T10:00:03+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
     {
       "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Standardized Reporting Forms for Food and Drug Administration Federally Funded Public Health Projects and Agreements",
       "summary": "The Food and Drug Administration (FDA, Agency, or we) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension of an existing collection of information, and to allow 60 days for public comment in response to the notice. This notice…",
@@ -226,7 +286,7 @@
     },
     {
       "title": "Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2026",
-      "summary": "Ten new medicines recommended for approvalEMA’s human medicines committee (CHMP) recommended 10 medicines for approval at its December 2026 meeting.Ambelvist (gadoquatrane)…, CHMP statistics Key figures from the December 2026&nbsp;CHMP&nbsp;meeting are represented in the graphic below. © European Medicines Agency&nbsp;, CHMP statistics:…, Positive recommendations on new medicines, Ambelvist International non-proprietary name (INN) gadoquatrane&nbsp; Marketing authorisation applicant Bayer AG…",
+      "summary": "Ten new medicines recommended for approvalEMA’s human medicines committee (CHMP) recommended 10 medicines for approval at its December 2026 meeting.Ambelvist (gadoquatrane)…, CHMP statistics Key figures from the December 2026&nbsp;CHMP&nbsp;meeting are represented in the graphic below. © European Medicines Agency, CHMP statistics:…, Positive recommendations on new medicines, Ambelvist International non-proprietary name (INN) gadoquatrane&nbsp; Marketing authorisation applicant Bayer AG…",
       "link": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
       "published": "2026-12-11T11:01:00+00:00",
       "agency": "EMA",
@@ -9177,18 +9237,6 @@
       "source": "MHRA news & alerts"
     },
     {
-      "title": "Medicines: get scientific advice from the MHRA",
-      "summary": "A summary of the types of scientific advice available at the MHRA, the process for getting advice and the fees involved.",
-      "link": "https://www.gov.uk/guidance/medicines-get-scientific-advice-from-mhra",
-      "published": "2026-08-14T10:51:49+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
       "title": "Determination That ANSAID (Flurbiprofen) Tablets, 50 Milligrams and 100 Milligrams, Were Not Withdrawn From Sale for Reasons of Safety or Effectiveness",
       "summary": "The Food and Drug Administration (FDA, Agency, or we) has determined that ANSAID (flurbiprofen) tablets, 50 milligrams (mg) and 100 mg, were not withdrawn from sale for reasons of safety or effectiveness. This determination will allow FDA to approve abbreviated new drug applications (ANDAs) for flurbiprofen tablets, 50 mg and 100 mg, if all other legal and regulatory requirements are met.",
       "link": "https://www.federalregister.gov/documents/2026/08/14/2026-16666/determination-that-ansaid-flurbiprofen-tablets-50-milligrams-and-100-milligrams-were-not-withdrawn",
@@ -12103,54 +12151,6 @@
       "feed_id": "uk-alerts",
       "feed_label": "UK Drug & Device Alerts",
       "source": "UK Drug & Medical Device Alerts"
-    },
-    {
-      "title": "Class 3 Medicines Recall: Flamingo Pharma UK Ltd, Flucloxacillin Capsules BP 500mg, EL(26)A/32",
-      "summary": "Flamingo Pharma UK Ltd have informed the MHRA that certain packs of Flucloxacillin Capsules BP 500mg contain the incorrect PIL. The affected packs contain the PIL for Amoxicillin 500mg Capsules instead of the PIL for Fluclox…",
-      "link": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-flamingo-pharma-uk-ltd-flucloxacillin-capsules-bp-500mg-el-26-a-slash-32",
-      "published": "2026-06-30T11:58:19+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "recall",
-      "feed_id": "uk-alerts",
-      "feed_label": "UK Drug & Device Alerts",
-      "source": "UK Drug & Medical Device Alerts"
-    },
-    {
-      "title": "Medical Devices; Anesthesiology Devices; Classification of the Monitor for Opioid Induced Impairment of Oxygenation",
-      "summary": "The Food and Drug Administration (FDA) is classifying the monitor for opioid induced impairment of oxygenation into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the monitor for opioid induced impairment of oxygenation. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of safety and…",
-      "link": "https://www.federalregister.gov/documents/2026/06/30/2026-13140/medical-devices-anesthesiology-devices-classification-of-the-monitor-for-opioid-induced-impairment",
-      "published": "2026-06-30T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Skin Patch for Treatment of Hyperhidrosis",
-      "summary": "The Food and Drug Administration (FDA) is classifying the skin patch for treatment of hyperhidrosis into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the skin patch for treatment of hyperhidrosis. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of safety and effectiveness of the device.…",
-      "link": "https://www.federalregister.gov/documents/2026/06/30/2026-13139/medical-devices-general-and-plastic-surgery-devices-classification-of-the-skin-patch-for-treatment",
-      "published": "2026-06-30T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Guidance: Borderline products: medical devices and other products",
-      "summary": "How the MHRA makes decisions on whether a borderline product is a medical device and whether medical devices regulations should apply.",
-      "link": "https://www.gov.uk/government/publications/borderlines-with-medical-devices",
-      "published": "2026-06-29T15:20:59+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
     }
   ]
 }
