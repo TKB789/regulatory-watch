@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T13:42:39.403065+00:00",
+  "generated_at": "2026-12-16T06:58:55.937514+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 7,
+  "new_this_run": 6,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
@@ -41,7 +41,7 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-15T13:35:07.489586+00:00",
+      "last_attempt": "2026-12-16T06:51:25.448575+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -51,7 +51,7 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-15T13:35:07.489586+00:00",
+      "last_attempt": "2026-12-16T06:51:25.448575+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -61,7 +61,7 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-15T13:35:07.489586+00:00",
+      "last_attempt": "2026-12-16T06:51:25.448575+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-15T13:35:07.489586+00:00",
-      "last_success": "2026-12-15T13:35:07.489586+00:00",
+      "last_attempt": "2026-12-16T06:51:25.448575+00:00",
+      "last_success": "2026-12-16T06:51:25.448575+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-15T13:35:07.489586+00:00",
+      "last_attempt": "2026-12-16T06:51:25.448575+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-15T13:35:07.489586+00:00",
+      "last_attempt": "2026-12-16T06:51:25.448575+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-15T13:35:07.489586+00:00",
-      "last_success": "2026-12-15T13:35:07.489586+00:00",
+      "last_attempt": "2026-12-16T06:51:25.448575+00:00",
+      "last_success": "2026-12-16T06:51:25.448575+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-15T13:35:07.489586+00:00",
-      "last_success": "2026-12-15T13:35:07.489586+00:00",
+      "last_attempt": "2026-12-16T06:51:25.448575+00:00",
+      "last_success": "2026-12-16T06:51:25.448575+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-15T13:35:07.489586+00:00",
-      "last_success": "2026-12-15T13:35:07.489586+00:00",
+      "last_attempt": "2026-12-16T06:51:25.448575+00:00",
+      "last_success": "2026-12-16T06:51:25.448575+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-15T13:35:07.489586+00:00",
+      "last_attempt": "2026-12-16T06:51:25.448575+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-15T13:35:07.489586+00:00",
-      "last_success": "2026-12-15T13:35:07.489586+00:00",
+      "last_attempt": "2026-12-16T06:51:25.448575+00:00",
+      "last_success": "2026-12-16T06:51:25.448575+00:00",
       "items_fetched": 14,
       "last_success_item_count": 14
     },
@@ -145,9 +145,9 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-15T13:35:07.489586+00:00",
+      "last_attempt": "2026-12-16T06:51:25.448575+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-15T13:35:07.489586+00:00",
+      "last_success": "2026-12-16T06:51:25.448575+00:00",
       "items_fetched": 0
     }
   ],
@@ -165,6 +165,66 @@
       "source": "EMA News & Press Releases"
     },
     {
+      "title": "Field Safety Notices: 07 to 11 December 2026",
+      "summary": "List of Field Safety Notices from 07 to 11 December 2026.",
+      "link": "https://www.gov.uk/drug-device-alerts/field-safety-notices-07-to-11-december-2026",
+      "published": "2026-12-15T15:56:06+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "recall",
+      "feed_id": "uk-alerts",
+      "feed_label": "UK Drug & Device Alerts",
+      "source": "UK Drug & Medical Device Alerts"
+    },
+    {
+      "title": "Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease",
+      "summary": "Atybry is an inhaled medicine used to treat pulmonary hypertension associated with interstitial lung disease, helping patients improve their ability to exercise.",
+      "link": "https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
+      "published": "2026-12-15T15:50:48+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "MHRA published its Business Plan for 2026/2027",
+      "summary": "MHRA embraces new technology to support innovation and get treatments to patients faster.",
+      "link": "https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027",
+      "published": "2026-12-15T14:18:17+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Corporate report: MHRA Business Plan: 2026 to 2027",
+      "summary": "The Medicines and Healthcare products Regulatory Agency (MHRA) Business Plan 2026 to 2027 sets out priorities, commitments and progress in delivering the MHRA 2030 Strategy.",
+      "link": "https://www.gov.uk/government/publications/mhra-business-plan-2026-to-2027",
+      "published": "2026-12-15T14:00:03+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Corporate report: MHRA Corporate Plan: 2023 to 2026 and Business Plan: 2025 to 2026",
+      "summary": "These reports outlined the MHRA’s Corporate and Business Plans, detailing the agency's strategic direction in 2023 to 2026.",
+      "link": "https://www.gov.uk/government/publications/mhra-corporate-plan-2023-to-2026",
+      "published": "2026-12-15T14:00:03+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
       "title": "Decision: Medical devices given exceptional use authorisations",
       "summary": "List of manufacturers and their medical devices granted an exemption by MHRA. The list also includes manufacturers whose exemption expired or was cancelled.",
       "link": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
@@ -175,6 +235,18 @@
       "feed_id": "mhra-news",
       "feed_label": "MHRA News",
       "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Spectrum Vascular Guidewire",
+      "summary": "It has been determined that there is a potential for the hydrophilic coating on the guidewire to swell inconsistently when hydrated with saline leading to clumping of the coating. This occurs most frequently on the distal coil section of the guidewire. When clumping occurs, the potential for hydrophilic coating displacement or detachment is increased. This could result in particle release entering the blood stream of the patient and could lead to a thromboembolic event, based on the size and…",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/spectrum-vascular-guidewire",
+      "published": "2026-12-15T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
     },
     {
       "title": "Call for expressions of interest for representatives of patients’ organisations on EMA’s Committee for Orphan Medicinal Products (COMP)",
@@ -12079,78 +12151,6 @@
       "feed_id": "hc-recalls",
       "feed_label": "Health Canada Recalls",
       "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Research: MHRA data requirements to support regulatory decision making",
-      "summary": "A regulator’s view on what the new UK Health Data Research Service must deliver.",
-      "link": "https://www.gov.uk/government/publications/mhra-data-requirements-to-support-regulatory-decision-making",
-      "published": "2026-07-02T08:34:28+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Borderline products: how to tell if your product is a medicine",
-      "summary": "How the MHRA makes decisions on what is a medicinal product (borderline products).",
-      "link": "https://www.gov.uk/guidance/borderline-products-how-to-tell-if-your-product-is-a-medicine",
-      "published": "2026-07-02T08:27:17+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Guidance: MHRA Innovation Office: guidance and support",
-      "summary": "We can provide access to world-class regulatory knowledge, expertise and experience from within the MHRA.",
-      "link": "https://www.gov.uk/government/publications/mhra-innovation-office-guidance-and-support",
-      "published": "2026-07-01T15:26:45+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Medicines: packaging, labelling and patient information leaflets",
-      "summary": "How to package medicines for sale and what information you must provide to consumers and healthcare professionals.",
-      "link": "https://www.gov.uk/guidance/medicines-packaging-labelling-and-patient-information-leaflets",
-      "published": "2026-07-01T14:18:01+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Guidance: Warning statements for labels and leaflets of certain medicines",
-      "summary": "This guidance sets out the warning statements which should appear on the label and/or in the leaflet of certain medicines.",
-      "link": "https://www.gov.uk/government/publications/warning-statements-for-labels-and-leaflets-of-certain-medicines",
-      "published": "2026-07-01T14:17:56+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Guidance: Best practice guidance on patient information leaflets",
-      "summary": "This guidance sets out the legal framework for patient information leaflets as described in EU and national legislation and best practice in the area of information design.",
-      "link": "https://www.gov.uk/government/publications/best-practice-guidance-on-patient-information-leaflets",
-      "published": "2026-07-01T14:17:53+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
     }
   ]
 }
