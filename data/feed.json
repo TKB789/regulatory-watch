@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T14:55:39.041764+00:00",
+  "generated_at": "2026-12-17T20:18:02.023226+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 7,
+  "new_this_run": 1,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
@@ -41,7 +41,7 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
+      "last_attempt": "2026-12-17T20:10:27.491084+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -51,7 +51,7 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
+      "last_attempt": "2026-12-17T20:10:27.491084+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -61,7 +61,7 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
+      "last_attempt": "2026-12-17T20:10:27.491084+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
-      "last_success": "2026-12-17T14:48:05.745191+00:00",
+      "last_attempt": "2026-12-17T20:10:27.491084+00:00",
+      "last_success": "2026-12-17T20:10:27.491084+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
+      "last_attempt": "2026-12-17T20:10:27.491084+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
+      "last_attempt": "2026-12-17T20:10:27.491084+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
-      "last_success": "2026-12-17T14:48:05.745191+00:00",
+      "last_attempt": "2026-12-17T20:10:27.491084+00:00",
+      "last_success": "2026-12-17T20:10:27.491084+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
-      "last_success": "2026-12-17T14:48:05.745191+00:00",
+      "last_attempt": "2026-12-17T20:10:27.491084+00:00",
+      "last_success": "2026-12-17T20:10:27.491084+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
-      "last_success": "2026-12-17T14:48:05.745191+00:00",
+      "last_attempt": "2026-12-17T20:10:27.491084+00:00",
+      "last_success": "2026-12-17T20:10:27.491084+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
+      "last_attempt": "2026-12-17T20:10:27.491084+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
-      "last_success": "2026-12-17T14:48:05.745191+00:00",
+      "last_attempt": "2026-12-17T20:10:27.491084+00:00",
+      "last_success": "2026-12-17T20:10:27.491084+00:00",
       "items_fetched": 15,
       "last_success_item_count": 15
     },
@@ -145,13 +145,25 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
+      "last_attempt": "2026-12-17T20:10:27.491084+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-17T14:48:05.745191+00:00",
+      "last_success": "2026-12-17T20:10:27.491084+00:00",
       "items_fetched": 0
     }
   ],
   "items": [
+    {
+      "title": "Guidance: Medical devices: list of UK approved bodies",
+      "summary": "Details of the organisations that are currently approved to undertake conformity assessments on medical devices.",
+      "link": "https://www.gov.uk/government/publications/medical-devices-uk-approved-bodies",
+      "published": "2026-12-17T15:15:24+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
     {
       "title": "Class 4 Medicines Defect Notification: Thornton & Ross Ltd (trading as STADA), Bortezomib STADA 2.5 mg/ml Solution for Injection, EL(26)A/57",
       "summary": "Thornton &amp; Ross Ltd has notified the MHRA of a potential risk of visible fibres (particles) in Bortezomib solution for injection (1.4mL vial) batch 262068K. Due to a shortage of product on the market, this batch will r…",
@@ -187,6 +199,18 @@
       "feed_id": "mhra-news",
       "feed_label": "MHRA News",
       "source": "MHRA news & alerts"
+    },
+    {
+      "title": "FARAWAVE™ Pulsed Field Ablation Catheters",
+      "summary": "Boston Scientific has identified a packaging defect that may result in holes, cuts, or tears in the sterile pouch, potentially compromising the sterile barrier and its ability to maintain product sterility through the point of use. The issue affects FARAWAVE™ 1.0 and FARAWAVE™ 2.0 navigation (NAV) and non-navigation (non-NAV) catheters manufactured and packaged between August 2024 and August 3, 2026. Devices manufactured after August 3, 2026 are not affected. A complete list of affected…",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/farawavetm-pulsed-field-ablation-catheters",
+      "published": "2026-12-17T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
     },
     {
       "title": "Transparency data: MHRA Performance Data",
@@ -11169,18 +11193,6 @@
       "source": "Federal Register — FDA documents"
     },
     {
-      "title": "Guidance: Medical devices: list of UK approved bodies",
-      "summary": "Details of the organisations that are currently approved to undertake conformity assessments on medical devices.",
-      "link": "https://www.gov.uk/government/publications/medical-devices-uk-approved-bodies",
-      "published": "2026-07-17T15:02:34+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
       "title": "Hot cars, hot luggage: why where you store your medicines matters this summer",
       "summary": "As part of the ‘Summer-proof your health’ campaign, the MHRA is reminding people that heat and poor storage, at home or while travelling, can affect how well some medicines work.",
       "link": "https://www.gov.uk/government/news/hot-cars-hot-luggage-why-where-you-store-your-medicines-matters-this-summer",
@@ -12139,18 +12151,6 @@
       "feed_id": "mhra-news",
       "feed_label": "MHRA News",
       "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Urinary Catheter Trays containing Cliniclean Pericare Wipes",
-      "summary": "Based on customer feedback, BD has identified that the Cliniclean Pericare Wipes provided within urinary catheter trays may be potentially contaminated with a lubricant used during the manufacturing process.",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/urinary-catheter-trays-containing-cliniclean-pericare-wipes",
-      "published": "2026-07-03T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
     }
   ]
 }
