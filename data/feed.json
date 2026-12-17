@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T08:03:41.984580+00:00",
+  "generated_at": "2026-12-17T14:55:39.041764+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 0,
+  "new_this_run": 7,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
@@ -41,7 +41,7 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-17T07:56:07.665093+00:00",
+      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -51,7 +51,7 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-17T07:56:07.665093+00:00",
+      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -61,7 +61,7 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-17T07:56:07.665093+00:00",
+      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-17T07:56:07.665093+00:00",
-      "last_success": "2026-12-17T07:56:07.665093+00:00",
+      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
+      "last_success": "2026-12-17T14:48:05.745191+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-17T07:56:07.665093+00:00",
+      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-17T07:56:07.665093+00:00",
+      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-17T07:56:07.665093+00:00",
-      "last_success": "2026-12-17T07:56:07.665093+00:00",
+      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
+      "last_success": "2026-12-17T14:48:05.745191+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-17T07:56:07.665093+00:00",
-      "last_success": "2026-12-17T07:56:07.665093+00:00",
+      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
+      "last_success": "2026-12-17T14:48:05.745191+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-17T07:56:07.665093+00:00",
-      "last_success": "2026-12-17T07:56:07.665093+00:00",
+      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
+      "last_success": "2026-12-17T14:48:05.745191+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-17T07:56:07.665093+00:00",
+      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-17T07:56:07.665093+00:00",
-      "last_success": "2026-12-17T07:56:07.665093+00:00",
+      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
+      "last_success": "2026-12-17T14:48:05.745191+00:00",
       "items_fetched": 15,
       "last_success_item_count": 15
     },
@@ -145,13 +145,133 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-17T07:56:07.665093+00:00",
+      "last_attempt": "2026-12-17T14:48:05.745191+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-17T07:56:07.665093+00:00",
+      "last_success": "2026-12-17T14:48:05.745191+00:00",
       "items_fetched": 0
     }
   ],
   "items": [
+    {
+      "title": "Class 4 Medicines Defect Notification: Thornton & Ross Ltd (trading as STADA), Bortezomib STADA 2.5 mg/ml Solution for Injection, EL(26)A/57",
+      "summary": "Thornton &amp; Ross Ltd has notified the MHRA of a potential risk of visible fibres (particles) in Bortezomib solution for injection (1.4mL vial) batch 262068K. Due to a shortage of product on the market, this batch will r…",
+      "link": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-thornton-and-ross-ltd-trading-as-stada-bortezomib-stada-2-dot-5-mg-slash-ml-solution-for-injection-el-26-a-slash-57",
+      "published": "2026-12-17T14:00:06+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "recall",
+      "feed_id": "uk-alerts",
+      "feed_label": "UK Drug & Device Alerts",
+      "source": "UK Drug & Medical Device Alerts"
+    },
+    {
+      "title": "Decision: Orphan registered medicinal products",
+      "summary": "A list of authorised orphan medicinal products registered by the UK licensing authority.",
+      "link": "https://www.gov.uk/government/publications/orphan-registered-medicinal-products",
+      "published": "2026-12-17T12:15:13+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Medicines: get scientific advice from the MHRA",
+      "summary": "A summary of the types of scientific advice available at the MHRA, the process for getting advice and the fees involved.",
+      "link": "https://www.gov.uk/guidance/medicines-get-scientific-advice-from-mhra",
+      "published": "2026-12-17T12:12:21+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Transparency data: MHRA Performance Data",
+      "summary": "Performance data for MHRA key performance indicators (KPIs) and information on the expected timeline to complete a specific regulatory function.",
+      "link": "https://www.gov.uk/government/publications/mhra-performance-data",
+      "published": "2026-12-17T10:00:04+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Medical Devices; Exemptions From Premarket Notification: Class I Devices",
+      "summary": "The Food and Drug Administration (FDA) is publishing a notice setting forth its determination that certain class I devices no longer require premarket notification, subject to certain limitations. FDA is publishing this notice in accordance with procedures established by the 21st Century Cures Act. The class I devices identified in this notice are now exempt from premarket notification requirements, subject to certain limitations. These exemptions will decrease regulatory burdens on the…",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25725/medical-devices-exemptions-from-premarket-notification-class-i-devices",
+      "published": "2026-12-17T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Determination That Fluosol (20% Intravascular Perfluorochemical Emulsion) Was Withdrawn From Sale for Reasons of Safety or Effectiveness",
+      "summary": "The Food and Drug Administration (FDA, Agency, or we) has determined that Fluosol (20% Intravascular Perfluorochemical Emulsion) was withdrawn from sale for reasons of safety or effectiveness. The Agency will not accept or approve abbreviated new drug applications (ANDAs) for Fluosol (20% Intravascular Perfluorochemical Emulsion).",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25678/determination-that-fluosol-20-intravascular-perfluorochemical-emulsion-was-withdrawn-from-sale-for",
+      "published": "2026-12-17T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Medical Devices; Exemptions From Premarket Notification: Class II Devices",
+      "summary": "The Food and Drug Administration (FDA) is publishing a notice setting forth its final determination to exempt a list of class II devices published in a February 6, 2026, Federal Register notice from premarket notification requirements, subject to certain limitations. These exemptions from premarket notification requirements, subject to certain limitations, are immediately in effect for such devices. These exemptions will decrease regulatory burdens on the medical device industry and will…",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25665/medical-devices-exemptions-from-premarket-notification-class-ii-devices",
+      "published": "2026-12-17T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Integrated Continuous Glucose Monitoring System With Sensor Containing Dexamethasone (or One of Its Ester Forms)",
+      "summary": "The Food and Drug Administration (FDA) is classifying the integrated continuous glucose monitoring system with sensor containing dexamethasone (or one of its ester forms) into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the integrated continuous glucose monitoring system with sensor containing dexamethasone (or one of its ester forms). We are taking this action…",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25662/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-integrated",
+      "published": "2026-12-17T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Authorization of Emergency Use of an In Vitro Diagnostic Device in Response to an Outbreak of Mpox; Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the issuance of an Emergency Use Authorization (EUA) (the Authorization) under the Federal Food, Drug, and Cosmetic Act (FD&amp;C Act) in response to an outbreak of mpox. FDA has issued an Authorization for an in vitro diagnostic device, cobas liat Lesion panel nucleic acid test, for the simultaneous qualitative detection and differentiation of DNA from monkeypox virus (MPXV clade I/II), Treponema pallidum (T. pallidum), herpes…",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25629/authorization-of-emergency-use-of-an-in-vitro-diagnostic-device-in-response-to-an-outbreak-of-mpox",
+      "published": "2026-12-17T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Medical Devices; Dental Devices; Classification of the Dental Image Analyzer",
+      "summary": "The Food and Drug Administration (FDA) is classifying the dental image analyzer into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the dental image analyzer. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also…",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25628/medical-devices-dental-devices-classification-of-the-dental-image-analyzer",
+      "published": "2026-12-17T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
     {
       "title": "Class 4 Medicines Defect Notification: Xeal Pharma, Ketamine Oral Solution, Various Products, EL(26)A/56",
       "summary": "Xeal Pharmaceuticals has informed the MHRA of a manufacturing formulation error affecting the strength of its unlicensed ketamine oral solution.",
@@ -451,18 +571,6 @@
       "feed_id": "uk-alerts",
       "feed_label": "UK Drug & Device Alerts",
       "source": "UK Drug & Medical Device Alerts"
-    },
-    {
-      "title": "Medicines: get scientific advice from the MHRA",
-      "summary": "A summary of the types of scientific advice available at the MHRA, the process for getting advice and the fees involved.",
-      "link": "https://www.gov.uk/guidance/medicines-get-scientific-advice-from-mhra",
-      "published": "2026-12-14T11:59:09+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
     },
     {
       "title": "UK leads world towards personalised mRNA cancer therapies with new framework",
@@ -847,18 +955,6 @@
       "feed_id": "federal-register",
       "feed_label": "Federal Register",
       "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Decision: Orphan registered medicinal products",
-      "summary": "A list of authorised orphan medicinal products registered by the UK licensing authority.",
-      "link": "https://www.gov.uk/government/publications/orphan-registered-medicinal-products",
-      "published": "2026-12-08T16:06:09+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
     },
     {
       "title": "Field Safety Notices: 30 November to 4 December 2026",
@@ -2131,18 +2227,6 @@
       "feed_id": "hc-recalls",
       "feed_label": "Health Canada Recalls",
       "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Transparency data: MHRA Performance Data",
-      "summary": "Performance data for MHRA key performance indicators (KPIs) and information on the expected timeline to complete a specific regulatory function.",
-      "link": "https://www.gov.uk/government/publications/mhra-performance-data",
-      "published": "2026-11-24T11:27:39+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
     },
     {
       "title": "Class 2 Medicines Recall: Quadrant Pharmaceuticals Limited (Parallel Import), Brintellix 5 mg film-coated tablets, EL(26)A/49",
@@ -12067,90 +12151,6 @@
       "feed_id": "hc-recalls",
       "feed_label": "Health Canada Recalls",
       "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Intramedullary Bone Saw Blade Assembly",
-      "summary": "Zimmer Biomet is conducting a medical device recall removal for various sizes of the Intramedullary Bone Sawblade Assembly due to potential sterile barrier packaging damaged caused by the exposed saw blade. It was identified internally that the tip protector was incorrectly placed on the blunt end of the device instead of the sawblade, leaving the saw blade exposed. The exposed saw blade has potential to damage the sterile barrier pouch, which has potential to result in loss of sterility.…",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/intramedullary-bone-saw-blade-assembly",
-      "published": "2026-07-03T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Hybrid Hydrophilic Microguidewire",
-      "summary": "Performance variability affecting the hydrophilic coating of Hybrid007 guidewires in specific lots may increase friction during microcatheter navigation. This may require guidewire replacement to complete the procedure, potentially prolonging procedure time and increasing the risk of procedure-related complications.",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/hybrid-hydrophilic-microguidewire",
-      "published": "2026-07-03T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "DLP Select 3D Arterial Cannula and DLP Elongated One Piece Arterial Cannulae",
-      "summary": "Beginning in April 2026, complaints were received regarding pinhole leaks in the wire-wound body of 22 Fr EOPA™ elongated one piece arterial cannulae and EOPA 3D™ arterial cannulae used during cardiopulmonary bypass procedures.",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/dlp-select-3d-arterial-cannula-and-dlp-elongated-one-piece-arterial-cannulae",
-      "published": "2026-07-03T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Guidance: Best practice in the labelling and packaging of medicines",
-      "summary": "This guidance explains the legal framework for labelling and packaging as described in UK legislation and gives best practice for producing medicines labelling and packaging.",
-      "link": "https://www.gov.uk/government/publications/best-practice-in-the-labelling-and-packaging-of-medicines",
-      "published": "2026-07-03T08:17:56+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Guidance: Submit changes to labels and Patient Information Leaflets as a self-certification",
-      "summary": "Guidance for submitting changes to labels and Patient Information Leaflets (PILs) as a self-certification.",
-      "link": "https://www.gov.uk/government/publications/submit-changes-to-labels-and-patient-information-leaflets-as-a-self-certification",
-      "published": "2026-07-03T08:15:43+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Making regulation a catalyst, not a barrier, for UK life sciences",
-      "summary": "MHRA CEO argues that for the UK’s long-term health and prosperity, regulation should help lead, rather than follow, innovation",
-      "link": "https://www.gov.uk/government/news/making-regulation-a-catalyst-not-a-barrier-for-uk-life-sciences",
-      "published": "2026-07-02T13:54:37+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "EMA steps up efforts on medicines for women’s health",
-      "summary": "EMA is launching initiatives to better embed women’s health considerations in medicines development and regulation. Women live longer than men on average but spend more of their…, Advancing developments in women’s health is one of my personal priorities. This is an area where we are seeing strong momentum at EU and global level, and where EMA is…, EMA’s initiatives in this area will be discussed through a dedicated women’s health workshop on 28-29 September. The workshop, broadcast live, will…",
-      "link": "https://www.ema.europa.eu/en/news/ema-steps-efforts-medicines-womens-health",
-      "published": "2026-07-02T12:30:00+00:00",
-      "agency": "EMA",
-      "region": "European Union",
-      "category": "guidance",
-      "feed_id": "eu-health",
-      "feed_label": "EMA News",
-      "source": "EMA News & Press Releases"
     }
   ]
 }
