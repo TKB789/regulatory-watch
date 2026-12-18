@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T07:40:53.047246+00:00",
+  "generated_at": "2026-12-18T14:38:53.556454+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 0,
+  "new_this_run": 4,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
@@ -41,7 +41,7 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-18T07:33:21.920137+00:00",
+      "last_attempt": "2026-12-18T14:31:21.333094+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -51,7 +51,7 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-18T07:33:21.920137+00:00",
+      "last_attempt": "2026-12-18T14:31:21.333094+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -61,7 +61,7 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-18T07:33:21.920137+00:00",
+      "last_attempt": "2026-12-18T14:31:21.333094+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-18T07:33:21.920137+00:00",
-      "last_success": "2026-12-18T07:33:21.920137+00:00",
+      "last_attempt": "2026-12-18T14:31:21.333094+00:00",
+      "last_success": "2026-12-18T14:31:21.333094+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-18T07:33:21.920137+00:00",
+      "last_attempt": "2026-12-18T14:31:21.333094+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-18T07:33:21.920137+00:00",
+      "last_attempt": "2026-12-18T14:31:21.333094+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-18T07:33:21.920137+00:00",
-      "last_success": "2026-12-18T07:33:21.920137+00:00",
+      "last_attempt": "2026-12-18T14:31:21.333094+00:00",
+      "last_success": "2026-12-18T14:31:21.333094+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-18T07:33:21.920137+00:00",
-      "last_success": "2026-12-18T07:33:21.920137+00:00",
+      "last_attempt": "2026-12-18T14:31:21.333094+00:00",
+      "last_success": "2026-12-18T14:31:21.333094+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-18T07:33:21.920137+00:00",
-      "last_success": "2026-12-18T07:33:21.920137+00:00",
+      "last_attempt": "2026-12-18T14:31:21.333094+00:00",
+      "last_success": "2026-12-18T14:31:21.333094+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-18T07:33:21.920137+00:00",
+      "last_attempt": "2026-12-18T14:31:21.333094+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,22 +136,70 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-18T07:33:21.920137+00:00",
-      "last_success": "2026-12-18T07:33:21.920137+00:00",
-      "items_fetched": 14,
-      "last_success_item_count": 14
+      "last_attempt": "2026-12-18T14:31:21.333094+00:00",
+      "last_success": "2026-12-18T14:31:21.333094+00:00",
+      "items_fetched": 15,
+      "last_success_item_count": 15
     },
     {
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-18T07:33:21.920137+00:00",
+      "last_attempt": "2026-12-18T14:31:21.333094+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-18T07:33:21.920137+00:00",
+      "last_success": "2026-12-18T14:31:21.333094+00:00",
       "items_fetched": 0
     }
   ],
   "items": [
+    {
+      "title": "National Patient Safety Alert: Class 1 Medicines Recall Notification: Recall of two batches of UNIPHYLLIN 200mg prolonged release tablets, manufactured by Ennogen IP Ltd due to faster than expected drug release, NatPSA/2026/008/MHRA",
+      "summary": "Ennogen IP Ltd is recalling two batches of Uniphyllin 200 mg tablets, batches 10029464 and 10029465, as a precaution following stability testing that identified faster than expected drug release.",
+      "link": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
+      "published": "2026-12-18T13:06:26+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "recall",
+      "feed_id": "uk-alerts",
+      "feed_label": "UK Drug & Device Alerts",
+      "source": "UK Drug & Medical Device Alerts"
+    },
+    {
+      "title": "Two batches of asthma medicine, Uniphyllin 200 mg recalled as a precaution",
+      "summary": "Two batches of Uniphyllin 200 mg prolonged-release tablets, numbers 10029464 and 10029465, have been recalled as a precaution following stability testing that identified faster than expected drug release.",
+      "link": "https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
+      "published": "2026-12-18T12:45:33+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "EMA business hours over holiday period",
+      "summary": "EMA's office is closed from 18:00 on Monday 21 December 2026 to 08:30 on Monday 4 January&nbsp;2027.Outside of working hours and on public holidays, it is possible to call our…",
+      "link": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3",
+      "published": "2026-12-18T11:00:00+00:00",
+      "agency": "EMA",
+      "region": "European Union",
+      "category": "guidance",
+      "feed_id": "eu-health",
+      "feed_label": "EMA News",
+      "source": "EMA News & Press Releases"
+    },
+    {
+      "title": "Eat, drink and be wary: stay safe this festive season",
+      "summary": "The Medicines and Healthcare products Regulatory Agency (MHRA) shares festive food and drink safety advice for people who take medicines or use medical devices.",
+      "link": "https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season",
+      "published": "2026-12-18T09:30:07+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
     {
       "title": "Guidance: Medical devices: list of UK approved bodies",
       "summary": "Details of the organisations that are currently approved to undertake conformity assessments on medical devices.",
@@ -12103,54 +12151,6 @@
       "feed_id": "federal-register",
       "feed_label": "Federal Register",
       "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Determination That VASOPRESSIN IN SODIUM CHLORIDE (vasopressin) 0.9%, Injection, 50 units/50 milliliters (1 unit/milliliters) Was Not Withdrawn From Sale for Reasons of Safety or Effectiveness",
-      "summary": "The Food and Drug Administration (FDA or Agency) has determined that VASOPRESSIN IN SODIUM CHLORIDE (vasopressin) 0.9%, injection, 50 units/50 milliliters (mL) (1 unit/mL) was not withdrawn from sale for reasons of safety or effectiveness. This determination will allow FDA to approve abbreviated new drug applications (ANDAs) for VASOPRESSIN IN SODIUM CHLORIDE (vasopressin) 0.9%, injection, 50 units/ 50 mL (1 unit/mL), if all other legal and regulatory requirements are met.",
-      "link": "https://www.federalregister.gov/documents/2026/07/06/2026-13492/determination-that-vasopressin-in-sodium-chloride-vasopressin-09-injection-50-units50-milliliters-1",
-      "published": "2026-07-06T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Unapproved SARMs found to be significantly underdosed",
-      "summary": "We are advising that Eagle Research Lab branded selective androgen receptor modulators (SARMs) pose a serious risk to your health and should not be taken.",
-      "link": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/unapproved-sarms-found-be-significantly-underdosed",
-      "published": "2026-07-05T14:00:00+00:00",
-      "agency": "TGA",
-      "region": "Australia",
-      "category": "postmarket",
-      "feed_id": "tga-news",
-      "feed_label": "TGA News",
-      "source": "TGA news & alerts"
-    },
-    {
-      "title": "Aidacare Aspire A205 Aluminium Patient Lifter",
-      "summary": "Aidacare Pty Ltd has updated the Instructions for Use (IFU) for the Aspire A205 Aluminium Patient Lifter. The IFU has been enhanced to strengthen existing instructions around correct and incorrect sling attachment methods and pre-use checks.",
-      "link": "https://www.tga.gov.au/safety/recalls-and-other-market-actions/market-actions/aidacare-aspire-a205-aluminium-patient-lifter",
-      "published": "2026-07-05T14:00:00+00:00",
-      "agency": "TGA",
-      "region": "Australia",
-      "category": "postmarket",
-      "feed_id": "tga-news",
-      "feed_label": "TGA News",
-      "source": "TGA news & alerts"
-    },
-    {
-      "title": "Semaglutide (Wegovy) approved to treat form of liver disease",
-      "summary": "The semaglutide injection has been approved to treat metabolic-associated steatohepatitis (MASH) in adults with moderate-to-advanced liver fibrosis.",
-      "link": "https://www.gov.uk/government/news/semaglutide-wegovy-approved-to-treat-form-of-liver-disease",
-      "published": "2026-07-03T14:25:57+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
     }
   ]
 }
