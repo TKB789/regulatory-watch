@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T20:45:22.026710+00:00",
+  "generated_at": "2026-12-22T03:04:48.543492+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 2,
+  "new_this_run": 1,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
@@ -41,7 +41,7 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-21T20:37:46.819648+00:00",
+      "last_attempt": "2026-12-22T02:57:15.056407+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -51,7 +51,7 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-21T20:37:46.819648+00:00",
+      "last_attempt": "2026-12-22T02:57:15.056407+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -61,7 +61,7 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-21T20:37:46.819648+00:00",
+      "last_attempt": "2026-12-22T02:57:15.056407+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-21T20:37:46.819648+00:00",
-      "last_success": "2026-12-21T20:37:46.819648+00:00",
+      "last_attempt": "2026-12-22T02:57:15.056407+00:00",
+      "last_success": "2026-12-22T02:57:15.056407+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-21T20:37:46.819648+00:00",
+      "last_attempt": "2026-12-22T02:57:15.056407+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-21T20:37:46.819648+00:00",
+      "last_attempt": "2026-12-22T02:57:15.056407+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-21T20:37:46.819648+00:00",
-      "last_success": "2026-12-21T20:37:46.819648+00:00",
+      "last_attempt": "2026-12-22T02:57:15.056407+00:00",
+      "last_success": "2026-12-22T02:57:15.056407+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-21T20:37:46.819648+00:00",
-      "last_success": "2026-12-21T20:37:46.819648+00:00",
+      "last_attempt": "2026-12-22T02:57:15.056407+00:00",
+      "last_success": "2026-12-22T02:57:15.056407+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-21T20:37:46.819648+00:00",
-      "last_success": "2026-12-21T20:37:46.819648+00:00",
+      "last_attempt": "2026-12-22T02:57:15.056407+00:00",
+      "last_success": "2026-12-22T02:57:15.056407+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-21T20:37:46.819648+00:00",
+      "last_attempt": "2026-12-22T02:57:15.056407+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-21T20:37:46.819648+00:00",
-      "last_success": "2026-12-21T20:37:46.819648+00:00",
+      "last_attempt": "2026-12-22T02:57:15.056407+00:00",
+      "last_success": "2026-12-22T02:57:15.056407+00:00",
       "items_fetched": 16,
       "last_success_item_count": 16
     },
@@ -145,9 +145,9 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-21T20:37:46.819648+00:00",
+      "last_attempt": "2026-12-22T02:57:15.056407+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-21T20:37:46.819648+00:00",
+      "last_success": "2026-12-22T02:57:15.056407+00:00",
       "items_fetched": 0
     }
   ],
@@ -175,6 +175,18 @@
       "feed_id": "eu-health",
       "feed_label": "EMA News",
       "source": "EMA News & Press Releases"
+    },
+    {
+      "title": "Beckman Coulter AU Immunochemistry System - Bicarbonate (CO2) Assay",
+      "summary": "Beckman Coulter previously communicated an interference effect related to elevated Lactate Dehydrogenase (LDH) concentrations in patient samples which may cause falsely increased bicarbonate results. Beckman Coulter has subsequently identified that the interference may vary not only by reagent lot but may also increase as the reagent ages.",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/beckman-coulter-au-immunochemistry-system-bicarbonate-co2-assay-1",
+      "published": "2026-12-21T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
     },
     {
       "title": "Guidance: COVID-19 test validation approved products",
@@ -12139,18 +12151,6 @@
       "feed_id": "tga-news",
       "feed_label": "TGA News",
       "source": "TGA news & alerts"
-    },
-    {
-      "title": "EMA fast tracks review of a medicine for metastatic pancreatic cancer",
-      "summary": "EMA’s human medicines committee (CHMP) has started a phased review of data on daraxonrasib, a medicine intended for the treatment of metastatic pancreatic cancer. A phased…",
-      "link": "https://www.ema.europa.eu/en/news/ema-fast-tracks-review-medicine-metastatic-pancreatic-cancer",
-      "published": "2026-07-07T12:30:00+00:00",
-      "agency": "EMA",
-      "region": "European Union",
-      "category": "guidance",
-      "feed_id": "eu-health",
-      "feed_label": "EMA News",
-      "source": "EMA News & Press Releases"
     }
   ]
 }
