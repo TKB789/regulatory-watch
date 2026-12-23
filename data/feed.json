@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T17:04:50.319334+00:00",
+  "generated_at": "2026-12-23T22:34:05.474208+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 3,
+  "new_this_run": 2,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
@@ -41,7 +41,7 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
+      "last_attempt": "2026-12-23T22:26:32.957248+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -51,7 +51,7 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
+      "last_attempt": "2026-12-23T22:26:32.957248+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -61,7 +61,7 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
+      "last_attempt": "2026-12-23T22:26:32.957248+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
-      "last_success": "2026-12-23T16:57:18.549058+00:00",
+      "last_attempt": "2026-12-23T22:26:32.957248+00:00",
+      "last_success": "2026-12-23T22:26:32.957248+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
+      "last_attempt": "2026-12-23T22:26:32.957248+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
+      "last_attempt": "2026-12-23T22:26:32.957248+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
-      "last_success": "2026-12-23T16:57:18.549058+00:00",
+      "last_attempt": "2026-12-23T22:26:32.957248+00:00",
+      "last_success": "2026-12-23T22:26:32.957248+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
-      "last_success": "2026-12-23T16:57:18.549058+00:00",
+      "last_attempt": "2026-12-23T22:26:32.957248+00:00",
+      "last_success": "2026-12-23T22:26:32.957248+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
-      "last_success": "2026-12-23T16:57:18.549058+00:00",
+      "last_attempt": "2026-12-23T22:26:32.957248+00:00",
+      "last_success": "2026-12-23T22:26:32.957248+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
+      "last_attempt": "2026-12-23T22:26:32.957248+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
-      "last_success": "2026-12-23T16:57:18.549058+00:00",
+      "last_attempt": "2026-12-23T22:26:32.957248+00:00",
+      "last_success": "2026-12-23T22:26:32.957248+00:00",
       "items_fetched": 16,
       "last_success_item_count": 16
     },
@@ -145,9 +145,9 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
+      "last_attempt": "2026-12-23T22:26:32.957248+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-23T16:57:18.549058+00:00",
+      "last_success": "2026-12-23T22:26:32.957248+00:00",
       "items_fetched": 0
     }
   ],
@@ -163,6 +163,30 @@
       "feed_id": "mhra-news",
       "feed_label": "MHRA News",
       "source": "MHRA news & alerts"
+    },
+    {
+      "title": "HAMILTON-C6 Ventilator",
+      "summary": "During Post Market Surveillance activities, Hamilton Medical AG identified software behaviors in HAMILTON-C6 ventilators with software versions 2.0.0 and 2.0.1 relating to alarms/software anomalies that may occur under specific operating conditions. As of November 01, 2026, Hamilton Medical AG had received no reports of related patient harm, serious injury, or death. Nevertheless, preventively hamilton medical ag supports the fact that HAMILTON-C6 devices with software versions 2.0.0 and 2.0.1…",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/hamilton-c6-ventilator",
+      "published": "2026-12-23T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "Plum Solo™ and Plum Duo™ Precision IV Pump",
+      "summary": "Issue 1: Internal testing identified a workflow that may cause a discrepancy between the patient parameters and the infusion program parameters displayed on the user interface for a weight- or BSA-based therapy.Issue 2: Internal testing found that there is a specific workflow where the pump starts the next therapy when the User selected the Callback with Delivery Stop option.",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/plum-solotm-and-plum-duotm-precision-iv-pump",
+      "published": "2026-12-23T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
     },
     {
       "title": "Instinct® Plus Endoscopic Clipping Device",
@@ -12127,30 +12151,6 @@
       "feed_id": "mhra-news",
       "feed_label": "MHRA News",
       "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 6-9 July 2026",
-      "summary": "PRAC agrees new safety information on desogestrel- and etonogestrel-containing contraceptives and Litfulo, a medicine to treat alopecia areata&nbsp; &nbsp;Desogestrel- and etonogestrel-…, Agenda Agenda of the PRAC meeting 6-9 July 2026Draft Reference Number: EMA/PRAC/141965/2026…, PRAC statistics: July 2026 , PRAC statistics: July 2026 English (EN) (174.12 KB - PDF)First published: 10/07/2026 View , Glossary Safety signal assessments. A safety signal is information which suggests a new…",
-      "link": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-6-9-july-2026",
-      "published": "2026-07-10T10:00:00+00:00",
-      "agency": "EMA",
-      "region": "European Union",
-      "category": "guidance",
-      "feed_id": "eu-health",
-      "feed_label": "EMA News",
-      "source": "EMA News & Press Releases"
-    },
-    {
-      "title": "Key Sun Kids Homeopathic Products",
-      "summary": "Key Sun Laboratories Pty Ltd is recalling 13 batches of Key Sun Kids Homeopathic Products, due to the risk of a small metal wire being present in the lozenge.",
-      "link": "https://www.tga.gov.au/safety/recalls-and-other-market-actions/market-actions/key-sun-kids-homeopathic-products",
-      "published": "2026-07-09T14:00:00+00:00",
-      "agency": "TGA",
-      "region": "Australia",
-      "category": "postmarket",
-      "feed_id": "tga-news",
-      "feed_label": "TGA News",
-      "source": "TGA news & alerts"
     }
   ]
 }
