@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T08:12:19.167443+00:00",
+  "generated_at": "2026-12-23T17:04:50.319334+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 0,
+  "new_this_run": 3,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
@@ -41,7 +41,7 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-23T08:04:48.689132+00:00",
+      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -51,7 +51,7 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-23T08:04:48.689132+00:00",
+      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -61,7 +61,7 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-23T08:04:48.689132+00:00",
+      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-23T08:04:48.689132+00:00",
-      "last_success": "2026-12-23T08:04:48.689132+00:00",
+      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
+      "last_success": "2026-12-23T16:57:18.549058+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-23T08:04:48.689132+00:00",
+      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-23T08:04:48.689132+00:00",
+      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-23T08:04:48.689132+00:00",
-      "last_success": "2026-12-23T08:04:48.689132+00:00",
+      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
+      "last_success": "2026-12-23T16:57:18.549058+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-23T08:04:48.689132+00:00",
-      "last_success": "2026-12-23T08:04:48.689132+00:00",
+      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
+      "last_success": "2026-12-23T16:57:18.549058+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-23T08:04:48.689132+00:00",
-      "last_success": "2026-12-23T08:04:48.689132+00:00",
+      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
+      "last_success": "2026-12-23T16:57:18.549058+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-23T08:04:48.689132+00:00",
+      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-23T08:04:48.689132+00:00",
-      "last_success": "2026-12-23T08:04:48.689132+00:00",
+      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
+      "last_success": "2026-12-23T16:57:18.549058+00:00",
       "items_fetched": 16,
       "last_success_item_count": 16
     },
@@ -145,13 +145,61 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-23T08:04:48.689132+00:00",
+      "last_attempt": "2026-12-23T16:57:18.549058+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-23T08:04:48.689132+00:00",
+      "last_success": "2026-12-23T16:57:18.549058+00:00",
       "items_fetched": 0
     }
   ],
   "items": [
+    {
+      "title": "Guidance: COVID-19 test validation approved products",
+      "summary": "Find out which COVID-19 test products have been approved.",
+      "link": "https://www.gov.uk/government/publications/covid-19-test-validation-approved-products",
+      "published": "2026-12-23T16:36:45+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Instinct® Plus Endoscopic Clipping Device",
+      "summary": "Complaints received that the clip did not release from the delivery catheter when the handle was actuated for deployment and the clip remained attached to the catheter. Investigation identified the cause as a crimp on an internal component (the coil catheter) which can prevent the clip from fully deploying.",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/instinctr-plus-endoscopic-clipping-device-0",
+      "published": "2026-12-23T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Anal Fistula Closure Device",
+      "summary": "The Food and Drug Administration (FDA) is classifying the anal fistula closure device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the anal fistula closure device. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action…",
+      "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26226/medical-devices-general-and-plastic-surgery-devices-classification-of-the-anal-fistula-closure",
+      "published": "2026-12-23T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Determination That VELTASSA (Patiromer) Powder for Oral Suspension, Equivalent to 25.2 Grams, Was Not Withdrawn From Sale for Reasons of Safety or Effectiveness",
+      "summary": "The Food and Drug Administration (FDA, Agency, or we) has determined that VELTASSA (patiromer) powder for oral suspension, equivalent to (EQ) 25.2 grams (g), was not withdrawn from sale for reasons of safety or effectiveness. This determination will allow FDA to approve abbreviated new drug applications (ANDAs) for patiromer powder for oral suspension, EQ 25.2 g, if all other legal and regulatory requirements are met.",
+      "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26195/determination-that-veltassa-patiromer-powder-for-oral-suspension-equivalent-to-252-grams-was-not",
+      "published": "2026-12-23T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
     {
       "title": "Exceptional Use Authorisation",
       "summary": "How to apply for an exceptional use authorisation to place medical devices on the UK market.",
@@ -355,18 +403,6 @@
       "feed_id": "hc-recalls",
       "feed_label": "Health Canada Recalls",
       "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Guidance: COVID-19 test validation approved products",
-      "summary": "Find out which COVID-19 test products have been approved.",
-      "link": "https://www.gov.uk/government/publications/covid-19-test-validation-approved-products",
-      "published": "2026-12-21T11:57:17+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
     },
     {
       "title": "Decision: Medical devices given exceptional use authorisations",
@@ -12115,42 +12151,6 @@
       "feed_id": "tga-news",
       "feed_label": "TGA News",
       "source": "TGA news & alerts"
-    },
-    {
-      "title": "ºM Warmer",
-      "summary": "A &nbsp;misplaced seal may cause leakage internally in the ºM Warmer device. This can lead to a shortcut of the electronics which may result in overheating. When the device and leaking fluids overheat, it has the potential for reaching temperatures that can cause burns (skin, nerve, Superficial Venous Thrombosis (SVT)) due to exposure to overheated device or fluid.",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/om-warmer",
-      "published": "2026-07-09T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Phantom® Hindfoot TTC/TC Ball Tipped Guide Rod",
-      "summary": "Zimmer Biomet Canada on behalf of Paragon 28, Inc. is conducting a lot-specific medical device recall removal of ball tipped guide rods used in the Phantom® Hindfoot TTC/TC Ball System. Two (2) complaints were received involving breaches in the sterile barrier of the pouch packaging. No clinical impact has been reported. The defectiveness was discovered on February 24, 2026. Issue was identified through the complaints handling process. Then the subsequent investigation followed that a recall…",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/phantomr-hindfoot-ttctc-ball-tipped-guide-rod",
-      "published": "2026-07-09T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Astral 150™",
-      "summary": "An internal electrical component (supercapacitor) may leak electrolyte over time. In rare cases, this may damage specific circuitry on the ventilator's Printed Circuit Board Assembly (\"PCBA\"), causing the ventilator to inadvertently enter a fail-safe state. In this state, the ventilator is no longer able to deliver therapy. Alternative means of ventilation must be provided.",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/astral-150tm",
-      "published": "2026-07-09T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
     }
   ]
 }
