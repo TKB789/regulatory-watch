@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T13:06:31.423797+00:00",
+  "generated_at": "2026-12-24T19:51:03.395136+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 0,
+  "new_this_run": 2,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
@@ -41,7 +41,7 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-24T12:59:01.030718+00:00",
+      "last_attempt": "2026-12-24T19:43:29.631190+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -51,7 +51,7 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-24T12:59:01.030718+00:00",
+      "last_attempt": "2026-12-24T19:43:29.631190+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -61,7 +61,7 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-24T12:59:01.030718+00:00",
+      "last_attempt": "2026-12-24T19:43:29.631190+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-11-29T22:23:00.127601+00:00",
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-24T12:59:01.030718+00:00",
-      "last_success": "2026-12-24T12:59:01.030718+00:00",
+      "last_attempt": "2026-12-24T19:43:29.631190+00:00",
+      "last_success": "2026-12-24T19:43:29.631190+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-24T12:59:01.030718+00:00",
+      "last_attempt": "2026-12-24T19:43:29.631190+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-24T12:59:01.030718+00:00",
+      "last_attempt": "2026-12-24T19:43:29.631190+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-24T12:59:01.030718+00:00",
-      "last_success": "2026-12-24T12:59:01.030718+00:00",
+      "last_attempt": "2026-12-24T19:43:29.631190+00:00",
+      "last_success": "2026-12-24T19:43:29.631190+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-24T12:59:01.030718+00:00",
-      "last_success": "2026-12-24T12:59:01.030718+00:00",
+      "last_attempt": "2026-12-24T19:43:29.631190+00:00",
+      "last_success": "2026-12-24T19:43:29.631190+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-24T12:59:01.030718+00:00",
-      "last_success": "2026-12-24T12:59:01.030718+00:00",
+      "last_attempt": "2026-12-24T19:43:29.631190+00:00",
+      "last_success": "2026-12-24T19:43:29.631190+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-24T12:59:01.030718+00:00",
+      "last_attempt": "2026-12-24T19:43:29.631190+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-24T12:59:01.030718+00:00",
-      "last_success": "2026-12-24T12:59:01.030718+00:00",
+      "last_attempt": "2026-12-24T19:43:29.631190+00:00",
+      "last_success": "2026-12-24T19:43:29.631190+00:00",
       "items_fetched": 16,
       "last_success_item_count": 16
     },
@@ -145,13 +145,37 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-24T12:59:01.030718+00:00",
+      "last_attempt": "2026-12-24T19:43:29.631190+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-24T12:59:01.030718+00:00",
+      "last_success": "2026-12-24T19:43:29.631190+00:00",
       "items_fetched": 0
     }
   ],
   "items": [
+    {
+      "title": "Recommendations To Reduce the Risk of Transfusion-Transmitted Malaria; Guidance for Industry; Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled &quot;Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria.&quot; The guidance document provides blood establishments that collect blood and blood components with FDA's revised recommendations to reduce the risk of transfusion- transmitted malaria (TTM). Specifically, the guidance provides recommendations for donor screening, donation testing, donor deferral, and product…",
+      "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26324/recommendations-to-reduce-the-risk-of-transfusion-transmitted-malaria-guidance-for-industry",
+      "published": "2026-12-28T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Pharmacy Compounding Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-Bulk Drug Substances Nominated for Inclusion on the Section 503A Bulk Drug Substances List",
+      "summary": "The Food and Drug Administration (FDA) announces a forthcoming public advisory committee meeting of the Pharmacy Compounding Advisory Committee (the Committee). The general function of the Committee is to provide advice and recommendations to FDA on scientific, technical, and medical issues concerning drug compounding under sections 503A and 503B of the Federal Food, Drug, and Cosmetic Act and, as required, any other product for which the Food and Drug Administration has regulatory…",
+      "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request",
+      "published": "2026-12-28T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
     {
       "title": "Guidance: COVID-19 test validation approved products",
       "summary": "Find out which COVID-19 test products have been approved.",
@@ -12127,30 +12151,6 @@
       "feed_id": "uk-alerts",
       "feed_label": "UK Drug & Device Alerts",
       "source": "UK Drug & Medical Device Alerts"
-    },
-    {
-      "title": "Drug Establishment Registration and Drug Listing Requirements for Establishments Engaged in Distributed Manufacturing and Certain Foreign Establishments",
-      "summary": "The Food and Drug Administration (FDA, the Agency, or we) is proposing to amend the drug establishment registration and drug listing requirements with respect to establishments engaged in distributed manufacturing and foreign drug establishments. This action, if finalized, will provide a pathway for a distributed manufacturing establishment that manufactures drugs at multiple different physical locations to register as a single drug manufacturing establishment and align drug establishment…",
-      "link": "https://www.federalregister.gov/documents/2026/07/13/2026-14073/drug-establishment-registration-and-drug-listing-requirements-for-establishments-engaged-in",
-      "published": "2026-07-13T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Yellow Cards: bad in football; brilliant in patient safety",
-      "summary": "As football fans across the country get behind England, the MHRA wants to keep any Yellow Cards off the pitch – and instead let people know that Yellow Cards can make an important impact in a very different way by helping make medicines and medical devices safer for everyone.",
-      "link": "https://www.gov.uk/government/news/yellow-cards-bad-in-football-brilliant-in-patient-safety",
-      "published": "2026-07-10T12:06:43+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
     }
   ]
 }
