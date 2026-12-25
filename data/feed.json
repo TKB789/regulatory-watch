@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-24T23:58:37.792023+00:00",
+  "generated_at": "2026-12-25T04:04:59.584619+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 0,
+  "new_this_run": 45,
   "pruned_this_run": 0,
   "failed_feeds": [
-    {
-      "name": "FDA Recalls",
-      "reason": "HTTP 404: Not Found"
-    },
-    {
-      "name": "FDA MedWatch Safety Alerts",
-      "reason": "HTTP 404: Not Found"
-    },
-    {
-      "name": "FDA Press Announcements",
-      "reason": "HTTP 404: Not Found"
-    },
     {
       "name": "IMDRF Working Groups",
       "reason": "The read operation timed out"
@@ -40,39 +28,36 @@
     {
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
-      "status": "error",
-      "last_attempt": "2026-12-24T23:51:06.269868+00:00",
-      "last_attempt_reason": "HTTP 404: Not Found",
-      "items_fetched": 0,
-      "last_success": "2026-11-29T22:23:00.127601+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-25T03:58:16.320423+00:00",
+      "last_success": "2026-12-25T03:58:16.320423+00:00",
+      "items_fetched": 20,
       "last_success_item_count": 20
     },
     {
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
-      "status": "error",
-      "last_attempt": "2026-12-24T23:51:06.269868+00:00",
-      "last_attempt_reason": "HTTP 404: Not Found",
-      "items_fetched": 0,
-      "last_success": "2026-11-29T22:23:00.127601+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-25T03:58:16.320423+00:00",
+      "last_success": "2026-12-25T03:58:16.320423+00:00",
+      "items_fetched": 20,
       "last_success_item_count": 20
     },
     {
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
-      "status": "error",
-      "last_attempt": "2026-12-24T23:51:06.269868+00:00",
-      "last_attempt_reason": "HTTP 404: Not Found",
-      "items_fetched": 0,
-      "last_success": "2026-11-29T22:23:00.127601+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-25T03:58:16.320423+00:00",
+      "last_success": "2026-12-25T03:58:16.320423+00:00",
+      "items_fetched": 20,
       "last_success_item_count": 20
     },
     {
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-24T23:51:06.269868+00:00",
-      "last_success": "2026-12-24T23:51:06.269868+00:00",
+      "last_attempt": "2026-12-25T03:58:16.320423+00:00",
+      "last_success": "2026-12-25T03:58:16.320423+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +65,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-24T23:51:06.269868+00:00",
+      "last_attempt": "2026-12-25T03:58:16.320423+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +75,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-24T23:51:06.269868+00:00",
+      "last_attempt": "2026-12-25T03:58:16.320423+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +85,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-24T23:51:06.269868+00:00",
-      "last_success": "2026-12-24T23:51:06.269868+00:00",
+      "last_attempt": "2026-12-25T03:58:16.320423+00:00",
+      "last_success": "2026-12-25T03:58:16.320423+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +94,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-24T23:51:06.269868+00:00",
-      "last_success": "2026-12-24T23:51:06.269868+00:00",
+      "last_attempt": "2026-12-25T03:58:16.320423+00:00",
+      "last_success": "2026-12-25T03:58:16.320423+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +103,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-24T23:51:06.269868+00:00",
-      "last_success": "2026-12-24T23:51:06.269868+00:00",
+      "last_attempt": "2026-12-25T03:58:16.320423+00:00",
+      "last_success": "2026-12-25T03:58:16.320423+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +112,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-24T23:51:06.269868+00:00",
+      "last_attempt": "2026-12-25T03:58:16.320423+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +121,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-24T23:51:06.269868+00:00",
-      "last_success": "2026-12-24T23:51:06.269868+00:00",
+      "last_attempt": "2026-12-25T03:58:16.320423+00:00",
+      "last_success": "2026-12-25T03:58:16.320423+00:00",
       "items_fetched": 16,
       "last_success_item_count": 16
     },
@@ -145,9 +130,9 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-24T23:51:06.269868+00:00",
+      "last_attempt": "2026-12-25T03:58:16.320423+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-24T23:51:06.269868+00:00",
+      "last_success": "2026-12-25T03:58:16.320423+00:00",
       "items_fetched": 0
     }
   ],
@@ -175,6 +160,18 @@
       "feed_id": "federal-register",
       "feed_label": "Federal Register",
       "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk",
+      "summary": "Ballerina Farm of Kamas, Utah is voluntarily recalling all jars of Ballerina Farm Tomato Relish and Chunky Pear &amp; Apple Sauce because they have the potential to be contaminated with Clostridium botulinum, a bacterium that can cause life-threatening illness or death. Consumers are warned not to use t",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
+      "published": "2026-12-25T00:23:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
     },
     {
       "title": "Guidance: COVID-19 test validation approved products",
@@ -249,6 +246,54 @@
       "source": "Federal Register — FDA documents"
     },
     {
+      "title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
+      "summary": "Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious or life-threatening allergic reaction if they consume this produ",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+      "published": "2026-12-22T21:24:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
+    },
+    {
+      "title": "RAWR Recalls One Lot of Chicken Eats Frozen Raw Cat Food Because of Possible Salmonella Health Risk",
+      "summary": "Like A Lion LLC DBA RAWR of Grass Valley, California, is voluntarily recalling one lot of its Chicken Eats frozen raw cat food because it has the potential to be contaminated with Salmonella, based on a test result from the U.S. Food and Drug Administration (FDA).",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
+      "published": "2026-12-22T21:14:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
+    },
+    {
+      "title": "California Snax Issues Allergy Alert on Undeclared Sesame in Raw Sprouted Organic Hummus and Flavor Variants",
+      "summary": "December 22, 2026, Calif Snax of Pacific Palisades, CA is recalling their Original Raw Sprouted Hummus, Kalamata Olive Hummus, Zattar Hummus, and Cilantro Jalapeno Hummus, because they may contain undeclared sesame. People who have an allergy or severe sensitivity to sesame run the risk of serious o",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+      "published": "2026-12-22T19:06:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
+    },
+    {
+      "title": "Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants",
+      "summary": "EDINA, Minn. (December 22, 2026) – Cub Foods recently became aware of a labeling issue involving a limited number of two-count filled chocolate croissants sold at three Cub locations. The product labels did not identify the product as two count Chocolate Hazelnut Filled Croissants and hazelnuts were",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+      "published": "2026-12-22T18:22:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
+    },
+    {
       "title": "Exceptional Use Authorisation",
       "summary": "How to apply for an exceptional use authorisation to place medical devices on the UK market.",
       "link": "https://www.gov.uk/guidance/exceptional-use-authorisation",
@@ -319,6 +364,42 @@
       "feed_id": "hc-recalls",
       "feed_label": "Health Canada Recalls",
       "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "Balloon Pump Correction: Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump",
+      "summary": "The Cardiosave IABP may contain incorrectly installed capacitors that could lead to the inability to start therapy or an interruption of ongoing therapy.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
+      "published": "2026-12-22T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Early Alert: Philips Issues Correction for Allura and Azurion Interventional Fluoroscopic X-Ray Systems",
+      "summary": "Various defects – including image flickering and inaccurate “Roadmap” anatomical reference – causing delay in diagnosis/treatment and/or procedural complications",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-interventional-fluoroscopic-x-ray-systems",
+      "published": "2026-12-22T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Evaluation of Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks: FDA Safety Communication",
+      "summary": "The FDA is evaluating safety concerns with the use of Shark CryoGlow and Shark CryoGlow Plus LED face mask devices",
+      "link": "http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety",
+      "published": "2026-12-22T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
     },
     {
       "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Clinical Trial Enrollment Action Plans for Clinical Studies",
@@ -417,6 +498,18 @@
       "source": "Federal Register — FDA documents"
     },
     {
+      "title": "Klein’s Naturals Issues Allergy Alert on Traces of Milk Allergen in Non-Dairy Chocolate Lentils",
+      "summary": "Kleins Naturals in Brooklyn, NY is recalling their Chocolate Lentil Line because it may contain traces of milk. People who have an allergy or severe sensitivity to milk run the risk of serious or life-threatening allergic reaction if they consume these products.",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
+      "published": "2026-12-21T22:29:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
+    },
+    {
       "title": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
       "summary": "The MHRA has approved trenibotulinumtoxinE for the temporary treatment of moderate to severe frown lines between the eyebrows when these have an important psychological impact in adult patients.",
       "link": "https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
@@ -475,6 +568,42 @@
       "feed_id": "mhra-news",
       "feed_label": "MHRA News",
       "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Anker Eufy Initiates Global Voluntary Recall for Select Batches of Smart Sock (Model: T8340）",
+      "summary": "Anker eufy is voluntarily recalling select batches of the T8340 Smart Sock sold globally from January 2023 through September 2026. In a select number of devices, a defect in the sock's adhesive can cause the top cover of the sensor to detach from the sensor itself and can cause a potential choking h",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/anker-eufy-initiates-global-voluntary-recall-select-batches-smart-sock-model-t8340",
+      "published": "2026-12-21T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems",
+      "summary": "Intersurgical is removing certain lots of smoothbore breathing systems that may have been manufactured with insufficient solvent to ensure a secure connection",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
+      "published": "2026-12-21T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Early Alert: Philips Issues Correction for Allura and Azurion Systems",
+      "summary": "The display may show previously acquired X-ray images instead of live fluoroscopy imaging when not prompted to do so – risking incorrect positioning, complications, delay in diagnosis, and/or inadequate/inappropriate treatment.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems",
+      "published": "2026-12-21T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
     },
     {
       "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
@@ -609,6 +738,54 @@
       "source": "Federal Register — FDA documents"
     },
     {
+      "title": "organicgirl Recalls Limited Quantity of 16-ounce Baby Spring Mix due to Possible Health Risk",
+      "summary": "SALINAS, Calif., Dec. 19, 2026 /PRNewswire/ -- Out of an abundance of caution, organicgirl is recalling 400 cases of organicgirl 16 oz. Baby Spring Mix due to the potential for adulteration by Listeria monocytogenes, an organism that can cause serious and sometimes fatal infections in young children",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
+      "published": "2026-12-19T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
+    },
+    {
+      "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
+      "summary": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.",
+      "link": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+      "published": "2026-12-18T22:34:36+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "guidance",
+      "feed_id": "fda-press",
+      "feed_label": "FDA Press",
+      "source": "FDA Press Announcements"
+    },
+    {
+      "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+      "summary": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S. clinical trials, from early first-in-human studies through late-stage developmen",
+      "link": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "published": "2026-12-18T16:47:26+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "guidance",
+      "feed_id": "fda-press",
+      "feed_label": "FDA Press",
+      "source": "FDA Press Announcements"
+    },
+    {
+      "title": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
+      "summary": "The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.",
+      "link": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+      "published": "2026-12-18T14:23:07+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "guidance",
+      "feed_id": "fda-press",
+      "feed_label": "FDA Press",
+      "source": "FDA Press Announcements"
+    },
+    {
       "title": "National Patient Safety Alert: Class 1 Medicines Recall Notification: Recall of two batches of UNIPHYLLIN 200mg prolonged release tablets, manufactured by Ennogen IP Ltd due to faster than expected drug release, NatPSA/2026/008/MHRA",
       "summary": "Ennogen IP Ltd is recalling two batches of Uniphyllin 200 mg tablets, batches 10029464 and 10029465, as a precaution following stability testing that identified faster than expected drug release.",
       "link": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
@@ -655,6 +832,66 @@
       "feed_id": "mhra-news",
       "feed_label": "MHRA News",
       "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Raley’s Voluntarily Recalls Raley’s Fruit Cocktail in Peach and Pear Juice Because of Possible Health Risk",
+      "summary": "Raley’s is voluntarily recalling Raley’s Fruit Cocktail in Peach and Pear Juice from Concentrate, 15 oz, from one lot because it may contain elevated levels of lead.",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+      "published": "2026-12-18T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
+    },
+    {
+      "title": "Hemodialysis System Correction: Outset Medical Updates Use Instructions for the Tablo Console and the TabloCart with Prefiltration Drawer",
+      "summary": "Outset Medical Tablo Console and TabloCart with Prefiltration Drawer power cord connections may overheat, posing fire, burn, and treatment interruption risks.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-system-correction-outset-medical-updates-use-instructions-tablo-console-and-tablocart",
+      "published": "2026-12-18T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Ventilator Correction: React Health Updates Use Instructions, Inspection Procedures for VOCSN Ventilators",
+      "summary": "IFT cable connector on VOCSN devices may become unseated and lose communication with internal flow transducer board leading to reboots, System Fault 10 Alarms.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/ventilator-correction-react-health-updates-use-instructions-inspection-procedures-vocsn-ventilators",
+      "published": "2026-12-18T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Early Alert: B. Braun Medical Inc. Removes Low Volume Bloodlines",
+      "summary": "Certain B3 low volume bloodlines may leak blood during hemodialysis, risking blood loss, treatment interruption, or microbial contamination.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines",
+      "published": "2026-12-18T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
+      "summary": "December 17, 2026 – GoMacro, Viola, WI is voluntarily recalling four lots of its Cherries + Berries MacroBar (2 oz) and five lots of its Breakfast Variety Packs because the recalled Cherries + Berries MacroBars (including those in the recalled Breakfast Variety Packs) may contain cherry pits or pit",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+      "published": "2026-12-17T19:57:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
     },
     {
       "title": "Guidance: Medical devices: list of UK approved bodies",
@@ -729,6 +966,42 @@
       "source": "MHRA news & alerts"
     },
     {
+      "title": "Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires",
+      "summary": "Vascular guidewire coating may displace or detach and enter patient bloodstream.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/vascular-guidewire-recall-heraeus-medical-components-removes-vascular-guidewires",
+      "published": "2026-12-17T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Potential for Over-Infusion, Under-Infusion, and Missed or Delayed Treatment when using Certain Infusion Sets with Large Volume Infusion Pumps - Letter to Health Care Providers",
+      "summary": "Certain infusion sets used with infusion pumps may cause over-, under-infusion, and missed or delayed treatment; review affected products, recommended actions",
+      "link": "http://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
+      "published": "2026-12-17T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Early Alert: NxStage Medical Updates Use Instructions for NxStage VersiHD",
+      "summary": "NxStage reports unexpected changes to therapy flow rate settings on the VersiHD cycler touchscreen without input from the user.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-nxstage-medical-updates-use-instructions-nxstage-versihd",
+      "published": "2026-12-17T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
       "title": "Medical Devices; Exemptions From Premarket Notification: Class I Devices",
       "summary": "The Food and Drug Administration (FDA) is publishing a notice setting forth its determination that certain class I devices no longer require premarket notification, subject to certain limitations. FDA is publishing this notice in accordance with procedures established by the 21st Century Cures Act. The class I devices identified in this notice are now exempt from premarket notification requirements, subject to certain limitations. These exemptions will decrease regulatory burdens on the…",
       "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25725/medical-devices-exemptions-from-premarket-notification-class-i-devices",
@@ -799,6 +1072,18 @@
       "feed_id": "federal-register",
       "feed_label": "Federal Register",
       "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk, Wheat and Soy",
+      "summary": "December 16, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake Dream and Cookies and Cream lots also contain undeclared wheat.",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+      "published": "2026-12-16T22:19:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
     },
     {
       "title": "Class 4 Medicines Defect Notification: Xeal Pharma, Ketamine Oral Solution, Various Products, EL(26)A/56",
@@ -933,6 +1218,30 @@
       "source": "EMA News & Press Releases"
     },
     {
+      "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+      "summary": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.",
+      "link": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "published": "2026-12-15T16:37:40+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "guidance",
+      "feed_id": "fda-press",
+      "feed_label": "FDA Press",
+      "source": "FDA Press Announcements"
+    },
+    {
+      "title": "Amy’s Kitchen, LLC Recalls Gluten Free Breakfast Tofu Scramble Wrap Due to Undeclared Milk",
+      "summary": "Amy’s Kitchen, LLC of Petaluma, California is recalling 341 cases of Amy’s Kitchen brand Gluten Free Breakfast Tofu Scramble Wraps, lot code 30I1626J, because it may contain undeclared milk. People who have a sensitivity or allergy to dairy may be at risk of a serious adverse reaction if they consu",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "published": "2026-12-15T16:32:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
+    },
+    {
       "title": "Field Safety Notices: 07 to 11 December 2026",
       "summary": "List of Field Safety Notices from 07 to 11 December 2026.",
       "link": "https://www.gov.uk/drug-device-alerts/field-safety-notices-07-to-11-december-2026",
@@ -955,6 +1264,18 @@
       "feed_id": "mhra-news",
       "feed_label": "MHRA News",
       "source": "MHRA news & alerts"
+    },
+    {
+      "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
+      "summary": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
+      "link": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+      "published": "2026-12-15T14:52:27+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "guidance",
+      "feed_id": "fda-press",
+      "feed_label": "FDA Press",
+      "source": "FDA Press Announcements"
     },
     {
       "title": "MHRA published its Business Plan for 2026/2027",
@@ -1017,6 +1338,30 @@
       "source": "EMA News & Press Releases"
     },
     {
+      "title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
+      "summary": "Spring Wire Guides containing hydrophilic coating may detach and release particles into the bloodstream, risking embolism.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+      "published": "2026-12-15T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Early Alert: Edwards Lifesciences Removes ECLIPTIS Left Atrial Appendage Exclusion System",
+      "summary": "The ECLIPTIS LAA exclusion system clip may be displaced or detach, which could require surgical intervention and increase the risk of stroke and cardiac injury.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-edwards-lifesciences-removes-ecliptis-left-atrial-appendage-exclusion-system",
+      "published": "2026-12-15T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
       "title": "Peripheral and Central Nervous System Drugs Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules",
       "summary": "The Food and Drug Administration (FDA) announces a forthcoming public advisory committee meeting of the Peripheral and Central Nervous System Drugs Advisory Committee (the Committee). The general function of the Committee is to provide advice and recommendations to FDA on the safety and effectiveness of marketed and investigational human drugs for use in neurological disease. The meeting will be open to the public. FDA is establishing a docket for public comment on this document.",
       "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
@@ -1053,6 +1398,18 @@
       "source": "Federal Register — FDA documents"
     },
     {
+      "title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk",
+      "summary": "December 8, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because the bars contain undeclared milk. People who have a milk allergy or severe sensitivity to milk run the risk of a serious or life-t",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+      "published": "2026-12-15T00:41:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
+    },
+    {
       "title": "Call for expressions of interest for independent scientific experts to participate in the work of EMA’s Pharmacovigilance Risk Assessment Committee (PRAC)",
       "summary": "The European Commission has launched a call for expressions of interest to appoint independent scientific experts to the European Medicines Agency’s Pharmacovigilance Risk…",
       "link": "https://www.ema.europa.eu/en/news/call-expressions-interest-independent-scientific-experts-participate-work-emas-pharmacovigilance-risk-assessment-committee-prac",
@@ -1063,6 +1420,18 @@
       "feed_id": "eu-health",
       "feed_label": "EMA News",
       "source": "EMA News & Press Releases"
+    },
+    {
+      "title": "Flowers Foods Issues Recall of Select Products Due to Possible Foreign Matter Contamination",
+      "summary": "THOMASVILLE, GA., December 14, 2026 – Flowers Foods, Inc. (NYSE: FLO) is recalling multiple products produced at Lepage Bakeries – Cedar St. in Lewiston, Maine, due to the potential presence of aluminum fragments.",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "published": "2026-12-14T19:58:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
     },
     {
       "title": "New medical device regulations to strengthen patient safety laid before Parliament",
@@ -1125,6 +1494,18 @@
       "source": "MHRA news & alerts"
     },
     {
+      "title": "B. Braun Medical Inc. Issues Nationwide Recall of Certain B3 Low Volume Bloodlines Due to Potential Blood Leakage",
+      "summary": "FOR IMMEDIATE RELEASE – December 14, 2026– Bethlehem, PA, B. Braun Medical Inc. is recalling 11 lots of B3 Low Volume Bloodlines, product codes B3-3632M3705 (Low Vol, No Chamber 2.6mm Pump Segment) and B3-4630M4705 (Low Vol, No Chamber 4.8mm Pump Segment), to the hospital/healthcare facility level",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/b-braun-medical-inc-issues-nationwide-recall-certain-b3-low-volume-bloodlines-due-potential-blood",
+      "published": "2026-12-14T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
       "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Standardized Reporting Forms for Food and Drug Administration Federally Funded Public Health Projects and Agreements",
       "summary": "The Food and Drug Administration (FDA, Agency, or we) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension of an existing collection of information, and to allow 60 days for public comment in response to the notice. This notice…",
       "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25310/agency-information-collection-activities-proposed-collection-comment-request-standardized-reporting",
@@ -1147,6 +1528,30 @@
       "feed_id": "federal-register",
       "feed_label": "Federal Register",
       "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
+      "summary": "The FDA approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD), as the first therapy approved for this rare, life-threatening disease.",
+      "link": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+      "published": "2026-12-11T22:29:40+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "guidance",
+      "feed_id": "fda-press",
+      "feed_label": "FDA Press",
+      "source": "FDA Press Announcements"
+    },
+    {
+      "title": "Hanscomb & Marra Inc. dba San Francisco Herb Company Recalls Yellow Dock Root Because of Possible Health Risk",
+      "summary": "Hanscomb &amp; Marra Inc. DBA San Francisco Herb Company of San Francisco, California is recalling 226 one-pound packages of Yellow Dock Root, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or e",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+      "published": "2026-12-11T21:35:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
     },
     {
       "title": "EMA Management Board: highlights of December 2026 meeting",
@@ -1389,6 +1794,30 @@
       "source": "MHRA news & alerts"
     },
     {
+      "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Taranka with Caviar”",
+      "summary": "Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Taranka with Caviar” was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic p",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+      "published": "2026-12-09T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
+    },
+    {
+      "title": "Zenith Foods LLC Issues Alert on Uneviscerated “BAKREU Dried Goby”",
+      "summary": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated. The recalled “BAKREU Dried Goby” was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a producti",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+      "published": "2026-12-09T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
+    },
+    {
       "title": "Zinpro Corporation, Filing of Food Additive Petition (Animal Use)",
       "summary": "The Food and Drug Administration (FDA or we) is announcing that we have filed a food additive petition, submitted by Zinpro Corporation, proposing that we amend our food additive regulations to provide for the safe use of zinc-L- selenomethionine complex as a source of selenium in complete feed for chickens and turkeys.",
       "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24998/zinpro-corporation-filing-of-food-additive-petition-animal-use",
@@ -1593,6 +2022,18 @@
       "source": "MHRA news & alerts"
     },
     {
+      "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
+      "summary": "FOR IMMEDIATE RELEASE – December 7, 2026 –Gland Pharma Ltd., India, is voluntarily recalling two (2) batches of Phytonadione Injectable Emulsion, USP 10 mg/mL, single-dose ampul, 1 mL, to the user/hospital level. Gland’s U.S. distribution partner, Glenmark Pharmaceuticals Inc., USA, has received cus",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
+      "published": "2026-12-08T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
       "title": "Sunlamp Products; Amendment to Performance Standard",
       "summary": "The Food and Drug Administration (FDA, we, or the Agency) is issuing a final rule to amend the electronic product performance standard for sunlamp products and ultraviolet (UV) lamps intended for use in these products. The standard was last substantively amended in 1985, and this action will improve consumer safety by requiring more effective communication about the risks posed by these products. These amendments will also reduce risks to consumers by modernizing technical requirements to…",
       "link": "https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard",
@@ -1665,6 +2106,42 @@
       "source": "UK Drug & Medical Device Alerts"
     },
     {
+      "title": "Post Consumer Brands Recalls Select Cereal Products Due to Potential Health Risk",
+      "summary": "LAKEVILLE, Minn., December 4, 2026 -- Post Consumer Brands (Post), Lakeville, MN, is initiating a voluntary recall of the cereal products outlined below due to a potential choking hazard.",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
+      "published": "2026-12-07T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
+    },
+    {
+      "title": "Positive Airway Pressure Device Correction: BMC Medical and React Health Update Firmware for Luna G3 APAP Devices",
+      "summary": "2024 firmware issue caused unexpected error and shutdown in Luna G3 APAP devices; some devices may not have firmware update and should be replaced",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
+      "published": "2026-12-07T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump",
+      "summary": "Cardiosave intra-aortic balloon pump software version D.03 may trigger an Autofill Failure Alarm, interrupting therapy and risking hemodynamic instability.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
+      "published": "2026-12-07T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
       "title": "Providing Submissions in Electronic Format-Postmarketing Safety Reports (Revised); Draft Guidance for Industry; Availability",
       "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry titled &quot;Providing Submissions in Electronic Format--Postmarketing Safety Reports (Revised).&quot; This draft revises the final guidance, which was issued in April 2022, and is intended to provide general information pertaining to electronic submission of postmarketing safety reports (individual case safety reports (ICSRs), attachments to ICSRs (ICSR attachments)), and other…",
       "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24752/providing-submissions-in-electronic-format-postmarketing-safety-reports-revised-draft-guidance-for",
@@ -1699,6 +2176,18 @@
       "feed_id": "federal-register",
       "feed_label": "Federal Register",
       "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Iyasa Holistics LLC Recalls 8 oz Organic Neem Leaf Powder (Lot No. 25247) Due to Possible Salmonella Health Risk",
+      "summary": "Iyasa Holistics LLC of Mechanicsburg, PA is voluntarily recalling its 8 oz packages of Organic Neem Leaf Powder, Lot No. 25247, because it has the potential to be contaminated with Salmonella",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-25247-due-possible-salmonella",
+      "published": "2026-12-05T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-recalls",
+      "feed_label": "FDA Recalls",
+      "source": "FDA Recalls"
     },
     {
       "title": "EMA welcomes publication of new EU pharmaceutical legislation",
@@ -1917,6 +2406,18 @@
       "source": "Federal Register — FDA documents"
     },
     {
+      "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+      "summary": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer.",
+      "link": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "published": "2026-12-03T16:11:03+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "guidance",
+      "feed_id": "fda-press",
+      "feed_label": "FDA Press",
+      "source": "FDA Press Announcements"
+    },
+    {
       "title": "Steriflush prefilled syringes supplied in Procedure Packs: stop using affected products and quarantine all remaining stock DSI/2026/015",
       "summary": "Sterisets Manufacturing S.A. have initiated a recall of Steriflush prefilled syringes as directed by the Portuguese competent authority Infarmed. This follows regulatory concerns identified during an inspection. Users should…",
       "link": "https://www.gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock",
@@ -2011,6 +2512,30 @@
       "feed_id": "mhra-news",
       "feed_label": "MHRA News",
       "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Early Alert: Outset Medical Issues Correction for Tablo Hemodialysis System Console",
+      "summary": "Outset Medical is making three corrections to the Tablo Hemodialysis System due to risk of infection, delayed/missed treatment, and slip hazard.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-outset-medical-issues-correction-tablo-hemodialysis-system-console",
+      "published": "2026-12-03T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Bag-Valve-Mask Resuscitator Recall: Compact Medical Removes and Updates Use Instructions for ButterflyBVM Bag-Valve-Mask Resuscitators",
+      "summary": "Compact Medical removes and updates use instructions for certain ButterflyBVM devices due to development of holes in bellows.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
+      "published": "2026-12-03T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
     },
     {
       "title": "Uniform Compliance Date for Food Labeling Regulations",
@@ -11605,546 +12130,6 @@
       "summary": "Macarthys Laboratories Ltd T/A Martindale Pharma has notified the MHRA of a manufacturing issue impacting several batches of Xaggitin XL Prolonged-release Tablets, due to the occurrence of incorrect tablet counts in the bott…",
       "link": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-macarthys-laboratories-ltd-t-slash-a-martindale-pharma-xaggitin-xl-prolonged-release-tablets-el-26-a-slash-35",
       "published": "2026-07-20T13:01:18+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "recall",
-      "feed_id": "uk-alerts",
-      "feed_label": "UK Drug & Device Alerts",
-      "source": "UK Drug & Medical Device Alerts"
-    },
-    {
-      "title": "Philips Achieva and Ingenia Systems",
-      "summary": "Philips has identified an issue where component failures in the gradient coil of the affected MR systems may act as a heat source with a potential to produce smoke and/or fire. If a component failure occurs, the user may observe the following: repeated scan abort error messages due to gradient amplifier fault detection unusual noise from the system in the examination or technical room burning smell smoke and/or fire. If smoke or a fire occurs, the risk to patients or operators may include…",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/philips-achieva-and-ingenia-systems",
-      "published": "2026-07-20T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Guidance: Medical devices: legal requirements for specific medical products",
-      "summary": "Information for manufacturers on the regulations that apply to prosthetic, orthotic and ophthalmic devices.",
-      "link": "https://www.gov.uk/government/publications/medical-devices-legal-requirements-for-specific-medical-devices",
-      "published": "2026-07-20T08:06:17+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Guidance: Custom-made medical devices in Great Britain",
-      "summary": "How to comply with the regulatory requirements for manufacturing custom-made medical devices.",
-      "link": "https://www.gov.uk/government/publications/custom-made-medical-devices",
-      "published": "2026-07-20T08:06:13+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Food Standards of Identity Modernization; Pasteurized Orange Juice",
-      "summary": "The Food and Drug Administration (FDA or we) is issuing a final rule to amend the standard of identity for pasteurized orange juice by lowering the minimum orange juice soluble solids content from 10.5[deg] to 10[deg] Brix and permitting up to 15 percent Citrus reticulata juice or Citrus reticulata hybrid juice, by volume. This final rule modernizes the pasteurized orange juice standard. This action responds to two citizen petitions: one submitted by the Florida Citrus Processors Association…",
-      "link": "https://www.federalregister.gov/documents/2026/07/20/2026-14573/food-standards-of-identity-modernization-pasteurized-orange-juice",
-      "published": "2026-07-20T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Hot cars, hot luggage: why where you store your medicines matters this summer",
-      "summary": "As part of the ‘Summer-proof your health’ campaign, the MHRA is reminding people that heat and poor storage, at home or while travelling, can affect how well some medicines work.",
-      "link": "https://www.gov.uk/government/news/hot-cars-hot-luggage-why-where-you-store-your-medicines-matters-this-summer",
-      "published": "2026-07-17T12:32:04+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Corporate report: Human Medicines Regulations (2012) Advisory Bodies Annual Report 2025",
-      "summary": "Annual Report of the Human Medicines Regulations (2012) Advisory Bodies - the Commission on Human Medicines (CHM) and the British Pharmacopoeia Commission.",
-      "link": "https://www.gov.uk/government/publications/human-medicines-regulations-2012-advisory-bodies-annual-report-2025",
-      "published": "2026-07-17T12:30:50+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Atellica® CH Urine Albumin (UAlb)",
-      "summary": "Siemens Healthineers has confirmed, through the investigation of customer complaints, the potential for the following issues associated with processing Atellica CH Urine Albumin (UAlb) tests on Atellica CH and Atellica CI analyzers.•&nbsp;&nbsp;&nbsp;&nbsp;Falsely depressed Atellica CH Urea Nitrogen (UN_c) results•&nbsp;&nbsp;&nbsp;&nbsp;Falsely depressed Atellica CH Enzymatic Hemoglobin A1c (A1c_E) results•&nbsp;&nbsp;&nbsp;&nbsp;Increased rate of reaction cuvette QC failuresThese issues may…",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/atellicar-ch-urine-albumin-ualb",
-      "published": "2026-07-17T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "ER-Spec Single-Use Vaginal Speculum with LED Light Source",
-      "summary": "Units from specific lots of the ER-Spec Single-Use Vaginal Speculum with LED Light Source, X-Small, may exhibit a plastic burr on the proximal plastic blade, near the integrated light source. The burr may introduce a potentially sharp plastic edge, in a contact region for both the patient and healthcare provider.&nbsp;",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/er-spec-single-use-vaginal-speculum-led-light-source",
-      "published": "2026-07-17T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Merge PACS",
-      "summary": "Merge PACS Dynamic Thumbnail Refresh feature may cause thumbnails from a previously opened patient study to display in the Thumbnail Bar of a different patient's study. As an immediate workaround, a configuration change disables automatic refresh of the Thumbnail Bar.",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/merge-pacs-3",
-      "published": "2026-07-17T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "4K UHD LCD Monitor",
-      "summary": "Olympus determined that the HDMI and DisplayPort (DP) connectors can become faulty resulting in image loss or image abnormalities if using one of those connectors. Olympus will follow up with affected customers to coordinate return of the monitor for repair.&nbsp;",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/4k-uhd-lcd-monitor",
-      "published": "2026-07-17T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Meeting highlights from the Committee for Veterinary Medicinal Products (CVMP) 14-16 July 2026",
-      "summary": "CVMP opinions on veterinary medicinal products&nbsp;The Committee adopted a positive opinion for a marketing authorisation for Bexatil&nbsp;for the reduction of hyperglycaemia in cats…",
-      "link": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-veterinary-medicinal-products-cvmp-14-16-july-2026",
-      "published": "2026-07-17T10:00:00+00:00",
-      "agency": "EMA",
-      "region": "European Union",
-      "category": "guidance",
-      "feed_id": "eu-health",
-      "feed_label": "EMA News",
-      "source": "EMA News & Press Releases"
-    },
-    {
-      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Accreditation Scheme for Conformity Assessment Program",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension of an existing collection of information, and to allow 60 days for public comment in response to the notice. This notice solicits…",
-      "link": "https://www.federalregister.gov/documents/2026/07/17/2026-14441/agency-information-collection-activities-proposed-collection-comment-request-accreditation-scheme",
-      "published": "2026-07-17T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Adverse Event Program for Medical Devices: (Medical Product Safety Network (MedSun))",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension of an existing collection of information, and to allow 60 days for public comment in response to the notice. This notice solicits…",
-      "link": "https://www.federalregister.gov/documents/2026/07/17/2026-14440/agency-information-collection-activities-proposed-collection-comment-request-adverse-event-program",
-      "published": "2026-07-17T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Infant Formula Requirements",
-      "summary": "The Food and Drug Administration (FDA or the Agency) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension of an existing collection of information, and to allow 60 days for public comment in response to the notice. This notice…",
-      "link": "https://www.federalregister.gov/documents/2026/07/17/2026-14438/agency-information-collection-activities-proposed-collection-comment-request-infant-formula",
-      "published": "2026-07-17T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Medical Devices; Voluntary Improvement Program",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension of an existing collection of information, and to allow 60 days for public comment in response to the notice. This notice solicits…",
-      "link": "https://www.federalregister.gov/documents/2026/07/17/2026-14436/agency-information-collection-activities-proposed-collection-comment-request-medical-devices",
-      "published": "2026-07-17T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Voluntary National Retail Food Regulatory Program Standards",
-      "summary": "The Food and Drug Administration (FDA or the Agency) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension of an existing collection of information, and to allow 60 days for public comment in response to the notice. This notice…",
-      "link": "https://www.federalregister.gov/documents/2026/07/17/2026-14435/agency-information-collection-activities-proposed-collection-comment-request-voluntary-national",
-      "published": "2026-07-17T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Requirements for Cosmetic Products",
-      "summary": "The Food and Drug Administration (FDA, the Agency, or we) is announcing an opportunity for public comment on the proposed collection of certain information by the Agency. Under the Paperwork Reduction Act of 1995 (PRA), Federal Agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension of an existing collection of information, and to allow 60 days for public comment in response to the notice. This notice…",
-      "link": "https://www.federalregister.gov/documents/2026/07/17/2026-14434/agency-information-collection-activities-proposed-collection-comment-request-requirements-for",
-      "published": "2026-07-17T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "V-Loc™ 90 and 180 Suture Products",
-      "summary": "On 29-Jan-2026 during a quality inspection at a manufacturing site, a V-Loc 180 unit was found with a hole in the breather pouch on the Tyvek side. The breather pouch serves as the sterile barrier system for the suture. Investigation determined the briller plate on the sealing station may be causing the hole. No complaints have been identified for this issue, but lots within the issue bounding have been released to Distribution Centers (DCs) and sold to customers. These released lots may also…",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/v-loctm-90-and-180-suture-products",
-      "published": "2026-07-16T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "SEMA 3",
-      "summary": "When an ECG is aquired with DEFIGARD Touch 7 or ARGUS PRO LifeCare 3 with the newest software, there might be a discrepancy between the aquiring device and SEMA. This results from inadequate processing by SEMA to an already filtered signal. SEMA should be updated to version 25.10.&nbsp;",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/sema-3",
-      "published": "2026-07-16T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "StrykeFlow PS and AHTO",
-      "summary": "There has been an increased amount in reported complaints consistently describing leaking from the handpiece during use.",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/strykeflow-ps-and-ahto",
-      "published": "2026-07-16T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Solar™ GI",
-      "summary": "Under extended clinical use conditions (e.g., long-duration studies), moisture generated within the pneumatic circuit may accumulate inside the system's internal tubing or at the hydrophobic filter (part of MPP T/PC tubing set) and pressure sensors. Accumulated moisture may affect airflow or pressure measurement performance if not properly removed. Water ingress in the air compressor can cause inaccurate pressure readings, resulting in excess fluid being administered to the patient than what…",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/solartm-gi",
-      "published": "2026-07-16T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "MHRA delivers record performance as 2025-26 Annual Report and Accounts confirms growing global influence",
-      "summary": "The Medicines and Healthcare products Regulatory Agency (MHRA) has published its 2025–26 Annual Report and Accounts highlighting a year of strong and consistent delivery as set out in the agency’s first Results and Forecast report earlier this year.",
-      "link": "https://www.gov.uk/government/news/mhra-delivers-record-performance-as-2025-26-annual-report-and-accounts-confirms-growing-global-influence",
-      "published": "2026-07-16T10:58:51+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Process for FDA Data Requests To Inform Certain Over-the-Counter Monograph Drug Activities; Procedure",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the process for FDA to issue Data Requests for the submission of data from the public to help inform certain future over-the counter (OTC) monograph drug activities, including development of FDA-initiated proposed orders to modify conditions described in an OTC monograph. FDA is issuing this notice to inform the public and interested parties of the process that FDA is implementing to issue these Data Requests.",
-      "link": "https://www.federalregister.gov/documents/2026/07/16/2026-14283/process-for-fda-data-requests-to-inform-certain-over-the-counter-monograph-drug-activities-procedure",
-      "published": "2026-07-16T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Updated warnings for botulinum toxin products following rare cases of botulism",
-      "summary": "The MHRA is strengthening safety warnings for all botulinum toxin type A products, following reports of rare cases of botulism linked to their use.",
-      "link": "https://www.gov.uk/government/news/updated-warnings-for-botulinum-toxin-products-following-rare-cases-of-botulism",
-      "published": "2026-07-15T13:52:16+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Clinical trials for medicines: ending a clinical trial",
-      "summary": "Guidance on the process for ending a clinical trial.",
-      "link": "https://www.gov.uk/guidance/clinical-trials-for-medicines-ending-a-clinical-trial",
-      "published": "2026-07-15T13:50:10+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "UK-donor plasma given go-ahead for new medicines",
-      "summary": "Medicines and Healthcare products Regulatory Agency (MHRA) has approved the use of UK‑donor plasma for five high‑priority plasma-derived medicinal products.",
-      "link": "https://www.gov.uk/government/news/mhra-safety-review-gives-uk-plasma-donations-go-ahead",
-      "published": "2026-07-15T13:38:24+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Botulinum toxin type A products: updated warnings regarding risk of iatrogenic botulism",
-      "summary": "Cases of iatrogenic botulism have been reported following the therapeutic or cosmetic use of botulinum toxin containing products where the toxin’s effect extends beyond the area of treatment. Patients should seek immediate medical advice if they experience signs and symptoms.",
-      "link": "https://www.gov.uk/drug-safety-update/botulinum-toxin-type-a-products-updated-warnings-regarding-risk-of-iatrogenic-botulism",
-      "published": "2026-07-15T13:00:15+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Leoni Plus",
-      "summary": "An electronic component may overheat internally.",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/leoni-plus",
-      "published": "2026-07-15T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Presource ®Kits containing Teleflex Pilling® Wecksorb Neurosponge",
-      "summary": "Cardinal Health was recently informed of a medical device recall from Teleflex concerning the Pilling® Wecksorb Neurosponge referenced. The recall is being issued due to out-of-specification, or potential out-of-specification levels of endotoxin.&nbsp;",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/presource-rkits-containing-teleflex-pillingr-wecksorb-neurosponge",
-      "published": "2026-07-15T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "CTP - Tubing sets",
-      "summary": "The manufacturer became aware of this issue due to six customer complaint reports. It was found that the sterile barrier was compromised, as the Tyvek lid was found opened prior to use. No harm to any person was reported. An internal investigation has confirmed that all affected products show a consistent similar defect pattern occurring at the same sealing area and were manufactured using the same tool. Therefore, this FSCA is limited to all sterile products within shelf-life manufactured…",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/ctp-tubing-sets",
-      "published": "2026-07-15T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Clinical trials for medicines: Clinical Trials Regulations transitional arrangements",
-      "summary": "Guidance on transitional arrangements for the Clinical Trials Regulations.",
-      "link": "https://www.gov.uk/guidance/clinical-trials-for-medicines-clinical-trials-regulations-transitional-arrangements",
-      "published": "2026-07-15T11:54:40+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "EMA and EISMEA boost cooperation to accelerate health innovations",
-      "summary": "EMA and the European Innovation Council and SMEs Executive Agency (EISMEA) have strengthened their cooperation in support of health innovation in the European Union (EU). Today…, Enabling innovation is central to our public health mission to bring new treatments to patients. Our collaboration with EISMEA helps us better support innovators to…, The earlier health innovators can engage with regulatory expertise, the better equipped they are to make informed development decisions, reduce risk and…",
-      "link": "https://www.ema.europa.eu/en/news/ema-eismea-boost-cooperation-accelerate-health-innovations",
-      "published": "2026-07-15T10:45:00+00:00",
-      "agency": "EMA",
-      "region": "European Union",
-      "category": "guidance",
-      "feed_id": "eu-health",
-      "feed_label": "EMA News",
-      "source": "EMA News & Press Releases"
-    },
-    {
-      "title": "Clinical trials for medicines: collection, verification and reporting of safety events",
-      "summary": "Guidance on the collection, verification, and reporting of safety events in clinical trials of an investigational medicinal product.",
-      "link": "https://www.gov.uk/guidance/clinical-trials-for-medicines-collection-verification-and-reporting-of-safety-events",
-      "published": "2026-07-15T10:36:39+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Corporate report: Medicines and Healthcare Products Regulatory Agency Annual Report and Accounts 2025 to 2026",
-      "summary": "MHRA annual report and accounts 2025 to 2026.",
-      "link": "https://www.gov.uk/government/publications/medicines-and-healthcare-products-regulatory-agency-annual-report-and-accounts-2025-to-2026",
-      "published": "2026-07-15T10:04:00+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Executive Director Emer Cooke's speech at the European Parliament's Committee on Public Health",
-      "summary": "Brussels, 14 July 2026Check against delivery (The published text is based on the prepared speech. Minor differences may have occurred during delivery)Dear Ms Jerkovic, dear…",
-      "link": "https://www.ema.europa.eu/en/news/executive-director-emer-cookes-speech-european-parliaments-committee-public-health",
-      "published": "2026-07-15T09:30:00+00:00",
-      "agency": "EMA",
-      "region": "European Union",
-      "category": "guidance",
-      "feed_id": "eu-health",
-      "feed_label": "EMA News",
-      "source": "EMA News & Press Releases"
-    },
-    {
-      "title": "Transparency data: Medicines and Healthcare products Regulatory Agency Privacy Notice",
-      "summary": "This privacy notice describes how we collect and use your personal information, in accordance with the Data Protection Act and the General Data Protection Regulation.",
-      "link": "https://www.gov.uk/government/publications/mhra-privacy-notice",
-      "published": "2026-07-14T14:07:17+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Publication of dashboard version 3.5 for the Study supporting the monitoring of availability of medical devices on the EU market",
-      "summary": "Publication of dashboard version 3.5 for the Study supporting the monitoring of availability of medical devices on the EU market",
-      "link": "https://health.ec.europa.eu/latest-updates/monitoring-availability-medical-devices-eu-market-2024-01-09_en",
-      "published": "2026-07-14T12:28:28+00:00",
-      "agency": "EU",
-      "region": "European Union",
-      "category": "prepub",
-      "feed_id": "eur-lex",
-      "feed_label": "EUR-Lex",
-      "source": "EUR-Lex — Recent regulations & directives"
-    },
-    {
-      "title": "Field Safety Notices: 6 to 10 July 2026",
-      "summary": "List of Field Safety Notices from 6 to 10 July 2026.",
-      "link": "https://www.gov.uk/drug-device-alerts/field-safety-notices-6-to-10-july-2026",
-      "published": "2026-07-14T09:19:00+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "recall",
-      "feed_id": "uk-alerts",
-      "feed_label": "UK Drug & Device Alerts",
-      "source": "UK Drug & Medical Device Alerts"
-    },
-    {
-      "title": "Guidance: In vitro diagnostic point-of-care test devices",
-      "summary": "Advice and guidance on the management and use of point-of-care testing (POCT) in vitro diagnostic (IVD) devices.",
-      "link": "https://www.gov.uk/government/publications/in-vitro-diagnostic-point-of-care-test-devices",
-      "published": "2026-07-14T08:40:53+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Psychedelic Drugs: Considerations for Clinical Investigations; Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled &quot;Psychedelic Drugs: Considerations for Clinical Investigations.&quot; Because interest in the therapeutic potential of psychedelic drugs has been increasing and designing clinical trials to evaluate these compounds presents unique challenges, FDA developed the draft guidance to present foundational aspects for sponsors to consider. This final guidance provides general…",
-      "link": "https://www.federalregister.gov/documents/2026/07/14/2026-14158/psychedelic-drugs-considerations-for-clinical-investigations-guidance-for-industry-availability",
-      "published": "2026-07-14T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Considerations for Potential Future Therapeutic Use of Psychedelic Drugs; Public Hearing; Request for Comments",
-      "summary": "The Food and Drug Administration (FDA, the Agency, or we) is announcing a public hearing on the potential future therapeutic use of psychedelic drugs. In collaboration with federal partners, FDA is holding this public hearing to obtain feedback and perspectives on issues associated with the potential future therapeutic use of drug products containing a psychedelic drug substance in supervised and supportive settings.",
-      "link": "https://www.federalregister.gov/documents/2026/07/14/2026-14155/considerations-for-potential-future-therapeutic-use-of-psychedelic-drugs-public-hearing-request-for",
-      "published": "2026-07-14T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Formal Meetings Between FDA and Sponsors or Requestors of Over-the-Counter Monograph Drugs",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled &quot;Formal Meetings Between FDA and Sponsors or Requestors of Over-the-Counter Monograph Drugs.&quot; This guidance provides recommendations to industry on formal meetings between FDA and sponsors or requestors of over-the- counter (OTC) monograph drugs or organizations nominated by sponsors or requestors to represent their interests in a proceeding and discusses the…",
-      "link": "https://www.federalregister.gov/documents/2026/07/14/2026-14120/formal-meetings-between-fda-and-sponsors-or-requestors-of-over-the-counter-monograph-drugs",
-      "published": "2026-07-14T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Topical Dermatologic Corticosteroids: In Vivo Bioequivalence; Guidance for Industry; Availability",
-      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance for industry titled &quot;Topical Dermatologic Corticosteroids: In Vivo Bioequivalence.&quot; This guidance provides recommendations to applicants who submit abbreviated new drug applications (ANDAs) for topical dermatologic corticosteroids of all potency groups (referred to in this notice as topical corticosteroids). The guidance describes recommendations for an in vivo pharmacodynamic approach…",
-      "link": "https://www.federalregister.gov/documents/2026/07/14/2026-14119/topical-dermatologic-corticosteroids-in-vivo-bioequivalence-guidance-for-industry-availability",
-      "published": "2026-07-14T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Register to make submissions to the MHRA",
-      "summary": "How to get access to MHRA submissions portals, how to use them, where to go for help.",
-      "link": "https://www.gov.uk/guidance/register-to-make-submissions-to-the-mhra",
-      "published": "2026-07-13T15:34:24+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Class 2 Medicines Recall: Beckton Dickson UK Ltd, ChloraPrep 1mL applicator, EL(26)A/34",
-      "summary": "Becton Dickinson UK Ltd are recalling batches of ChloraPrep 2% w/v / 70% v/v cutaneous solution 1mL applicators due to a potential breach of sterility in the packaging process.",
-      "link": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-beckton-dickson-uk-ltd-chloraprep-1ml-applicator-el-26-a-slash-34",
-      "published": "2026-07-13T12:03:35+00:00",
       "agency": "MHRA",
       "region": "United Kingdom",
       "category": "recall",
