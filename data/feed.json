@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T11:34:54.307369+00:00",
+  "generated_at": "2026-12-30T19:01:13.578660+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 3,
+  "new_this_run": 4,
   "pruned_this_run": 0,
   "failed_feeds": [
     {
@@ -41,7 +41,7 @@
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
       "status": "error",
-      "last_attempt": "2026-12-30T11:27:21.821807+00:00",
+      "last_attempt": "2026-12-30T18:53:40.095777+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-12-25T03:58:16.320423+00:00",
@@ -51,7 +51,7 @@
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
       "status": "error",
-      "last_attempt": "2026-12-30T11:27:21.821807+00:00",
+      "last_attempt": "2026-12-30T18:53:40.095777+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-12-25T03:58:16.320423+00:00",
@@ -61,7 +61,7 @@
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
       "status": "error",
-      "last_attempt": "2026-12-30T11:27:21.821807+00:00",
+      "last_attempt": "2026-12-30T18:53:40.095777+00:00",
       "last_attempt_reason": "HTTP 404: Not Found",
       "items_fetched": 0,
       "last_success": "2026-12-25T03:58:16.320423+00:00",
@@ -71,8 +71,8 @@
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-30T11:27:21.821807+00:00",
-      "last_success": "2026-12-30T11:27:21.821807+00:00",
+      "last_attempt": "2026-12-30T18:53:40.095777+00:00",
+      "last_success": "2026-12-30T18:53:40.095777+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -80,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-30T11:27:21.821807+00:00",
+      "last_attempt": "2026-12-30T18:53:40.095777+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -90,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-30T11:27:21.821807+00:00",
+      "last_attempt": "2026-12-30T18:53:40.095777+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -100,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-30T11:27:21.821807+00:00",
-      "last_success": "2026-12-30T11:27:21.821807+00:00",
+      "last_attempt": "2026-12-30T18:53:40.095777+00:00",
+      "last_success": "2026-12-30T18:53:40.095777+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -109,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-30T11:27:21.821807+00:00",
-      "last_success": "2026-12-30T11:27:21.821807+00:00",
+      "last_attempt": "2026-12-30T18:53:40.095777+00:00",
+      "last_success": "2026-12-30T18:53:40.095777+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -118,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-30T11:27:21.821807+00:00",
-      "last_success": "2026-12-30T11:27:21.821807+00:00",
+      "last_attempt": "2026-12-30T18:53:40.095777+00:00",
+      "last_success": "2026-12-30T18:53:40.095777+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -127,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-30T11:27:21.821807+00:00",
+      "last_attempt": "2026-12-30T18:53:40.095777+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -136,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-30T11:27:21.821807+00:00",
-      "last_success": "2026-12-30T11:27:21.821807+00:00",
+      "last_attempt": "2026-12-30T18:53:40.095777+00:00",
+      "last_success": "2026-12-30T18:53:40.095777+00:00",
       "items_fetched": 13,
       "last_success_item_count": 13
     },
@@ -145,13 +145,61 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-30T11:27:21.821807+00:00",
+      "last_attempt": "2026-12-30T18:53:40.095777+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-30T11:27:21.821807+00:00",
+      "last_success": "2026-12-30T18:53:40.095777+00:00",
       "items_fetched": 0
     }
   ],
   "items": [
+    {
+      "title": "Arco FP, Arco FP-S",
+      "summary": "A critical cybersecurity vulnerability in TeamViewer software installed on affected medical devices could allow unauthorized remote code execution, potentially compromising imaging functionality and patient data. Users must arrange for the installation of the applicable TeamViewer security update in accordance with the dedicated ATS Service Procedure.&nbsp;",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/arco-fp-arco-fp-s",
+      "published": "2026-12-30T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "Augment® Injectable",
+      "summary": "Stryker has confirmed that one specific lot of Augment® Injectable Bone Graft Kits may have experienced an unverified temperature excursion during transit. As a result, conformance to the labelled 2–8°C shipping condition cannot be demonstrated by Stryker.",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/augmentr-injectable",
+      "published": "2026-12-30T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "Clinical Trials Regulations webinar recordings",
+      "summary": "Webinar recordings providing information about plans for implementing the new Clinical Trial Regulations.",
+      "link": "https://www.gov.uk/guidance/clinical-trials-regulations-webinar-recordings",
+      "published": "2026-12-30T11:28:27+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Corporate report: MHRA Women’s Health Programme 2026-2030",
+      "summary": "The Women’s Health Programme supports better evidence and regulation of medicines and medical devices to improve health outcomes for women.",
+      "link": "https://www.gov.uk/government/publications/mhra-womens-health-programme-2026-2030",
+      "published": "2026-12-30T11:28:20+00:00",
+      "agency": "MHRA",
+      "region": "United Kingdom",
+      "category": "postmarket",
+      "feed_id": "mhra-news",
+      "feed_label": "MHRA News",
+      "source": "MHRA news & alerts"
+    },
     {
       "title": "Decision: Medical devices given exceptional use authorisations",
       "summary": "List of manufacturers and their medical devices granted an exemption by MHRA. The list also includes manufacturers whose exemption expired or was cancelled.",
@@ -163,6 +211,18 @@
       "feed_id": "mhra-news",
       "feed_label": "MHRA News",
       "source": "MHRA news & alerts"
+    },
+    {
+      "title": "Kemin Industries, Inc., Filing of Food Additive Petition (Animal Use)",
+      "summary": "The Food and Drug Administration (FDA or we) is announcing that we have filed a food additive petition, submitted by Kemin Industries, Inc., proposing that we amend our food additive regulations to provide for the safe use of Peroxypropionic acid solution as a chemical preservative in poultry feed and feed ingredients.",
+      "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26555/kemin-industries-inc-filing-of-food-additive-petition-animal-use",
+      "published": "2026-12-30T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
     },
     {
       "title": "Don't let weight-loss quick fixes be a fast track to dangerous side-effects",
@@ -4057,18 +4117,6 @@
       "summary": "How the MHRA Strategy to 2030 sets out to deliver health and prosperity for all, through scientific excellence.",
       "link": "https://www.gov.uk/government/publications/mhra-strategy-2030",
       "published": "2026-11-16T12:19:09+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Corporate report: MHRA Women’s Health Programme 2026-2030",
-      "summary": "The Women’s Health Programme supports better evidence and regulation of medicines and medical devices to improve health outcomes for women.",
-      "link": "https://www.gov.uk/government/publications/mhra-womens-health-programme-2026-2030",
-      "published": "2026-11-16T08:00:00+00:00",
       "agency": "MHRA",
       "region": "United Kingdom",
       "category": "postmarket",
@@ -12103,54 +12151,6 @@
       "feed_id": "federal-register",
       "feed_label": "Federal Register",
       "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Premarket Notifications Submission",
-      "summary": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "link": "https://www.federalregister.gov/documents/2026/07/22/2026-14707/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "published": "2026-07-22T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
-    },
-    {
-      "title": "Domperidone: new contraindication in patients with phaeochromocytoma due to the risk of severe hypertension",
-      "summary": "The product information has been updated for all domperidone products, to include a contraindication for patients with confirmed or suspected phaeochromocytoma (a rare tumour of the adrenal gland), due to the risk of episodes of severe hypertension.",
-      "link": "https://www.gov.uk/drug-safety-update/domperidone-new-contraindication-in-patients-with-phaeochromocytoma-due-to-the-risk-of-severe-hypertension",
-      "published": "2026-07-21T13:00:37+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Cardinal Health - Presource® Kits Containing the Ritmed® Neurological Sponges",
-      "summary": "Cardinal Health was recently informed of a medical device recall from MEDICOM concerning the Ritmed® Neurological Sponges referenced. The recall is being issued due to unexpected variability of endotoxin levels on the products.",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/cardinal-health-presourcer-kits-containing-ritmedr-neurological-sponges",
-      "published": "2026-07-21T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Shimadzu X-ray High Voltage Generators",
-      "summary": "Shimadzu Corporation has identified a potential issue in the X-ray High Voltage Generator. Contacts of the electromagnetic contactors inside the generator may remain welded, allowing the electricity to flow even if the system was tuned off. This can cause overheating of the circuit, damage to surrounding parts and potentially produce smoke.",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/shimadzu-x-ray-high-voltage-generators",
-      "published": "2026-07-21T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
     }
   ]
 }
