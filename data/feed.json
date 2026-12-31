@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-31T08:56:18.065767+00:00",
+  "generated_at": "2026-12-31T17:45:24.158548+00:00",
   "item_count": 1000,
   "feed_count": 12,
-  "new_this_run": 7,
+  "new_this_run": 5,
   "pruned_this_run": 0,
   "failed_feeds": [
+    {
+      "name": "FDA Recalls",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "name": "FDA MedWatch Safety Alerts",
+      "reason": "HTTP 404: Not Found"
+    },
+    {
+      "name": "FDA Press Announcements",
+      "reason": "HTTP 404: Not Found"
+    },
     {
       "name": "IMDRF Working Groups",
       "reason": "The read operation timed out"
@@ -28,36 +40,39 @@
     {
       "name": "FDA Recalls",
       "feed_id": "fda-recalls",
-      "status": "ok",
-      "last_attempt": "2026-12-31T08:49:34.974405+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-31T17:37:51.901279+00:00",
+      "last_attempt_reason": "HTTP 404: Not Found",
+      "items_fetched": 0,
       "last_success": "2026-12-31T08:49:34.974405+00:00",
-      "items_fetched": 20,
       "last_success_item_count": 20
     },
     {
       "name": "FDA MedWatch Safety Alerts",
       "feed_id": "fda-medwatch",
-      "status": "ok",
-      "last_attempt": "2026-12-31T08:49:34.974405+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-31T17:37:51.901279+00:00",
+      "last_attempt_reason": "HTTP 404: Not Found",
+      "items_fetched": 0,
       "last_success": "2026-12-31T08:49:34.974405+00:00",
-      "items_fetched": 20,
       "last_success_item_count": 20
     },
     {
       "name": "FDA Press Announcements",
       "feed_id": "fda-press",
-      "status": "ok",
-      "last_attempt": "2026-12-31T08:49:34.974405+00:00",
+      "status": "error",
+      "last_attempt": "2026-12-31T17:37:51.901279+00:00",
+      "last_attempt_reason": "HTTP 404: Not Found",
+      "items_fetched": 0,
       "last_success": "2026-12-31T08:49:34.974405+00:00",
-      "items_fetched": 20,
       "last_success_item_count": 20
     },
     {
       "name": "Federal Register — FDA documents",
       "feed_id": "federal-register",
       "status": "ok",
-      "last_attempt": "2026-12-31T08:49:34.974405+00:00",
-      "last_success": "2026-12-31T08:49:34.974405+00:00",
+      "last_attempt": "2026-12-31T17:37:51.901279+00:00",
+      "last_success": "2026-12-31T17:37:51.901279+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -65,7 +80,7 @@
       "name": "IMDRF Working Groups",
       "feed_id": "imdrf-wg",
       "status": "error",
-      "last_attempt": "2026-12-31T08:49:34.974405+00:00",
+      "last_attempt": "2026-12-31T17:37:51.901279+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -75,7 +90,7 @@
       "name": "IMDRF Consultations",
       "feed_id": "imdrf-consult",
       "status": "error",
-      "last_attempt": "2026-12-31T08:49:34.974405+00:00",
+      "last_attempt": "2026-12-31T17:37:51.901279+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-07-07T02:13:20.130537+00:00",
@@ -85,8 +100,8 @@
       "name": "MHRA news & alerts",
       "feed_id": "mhra-news",
       "status": "ok",
-      "last_attempt": "2026-12-31T08:49:34.974405+00:00",
-      "last_success": "2026-12-31T08:49:34.974405+00:00",
+      "last_attempt": "2026-12-31T17:37:51.901279+00:00",
+      "last_success": "2026-12-31T17:37:51.901279+00:00",
       "items_fetched": 20,
       "last_success_item_count": 20
     },
@@ -94,8 +109,8 @@
       "name": "UK Drug & Medical Device Alerts",
       "feed_id": "uk-alerts",
       "status": "ok",
-      "last_attempt": "2026-12-31T08:49:34.974405+00:00",
-      "last_success": "2026-12-31T08:49:34.974405+00:00",
+      "last_attempt": "2026-12-31T17:37:51.901279+00:00",
+      "last_success": "2026-12-31T17:37:51.901279+00:00",
       "items_fetched": 25,
       "last_success_item_count": 25
     },
@@ -103,8 +118,8 @@
       "name": "Health Canada Medical Device Recalls",
       "feed_id": "hc-recalls",
       "status": "ok",
-      "last_attempt": "2026-12-31T08:49:34.974405+00:00",
-      "last_success": "2026-12-31T08:49:34.974405+00:00",
+      "last_attempt": "2026-12-31T17:37:51.901279+00:00",
+      "last_success": "2026-12-31T17:37:51.901279+00:00",
       "items_fetched": 3,
       "last_success_item_count": 3
     },
@@ -112,7 +127,7 @@
       "name": "TGA news & alerts",
       "feed_id": "tga-news",
       "status": "error",
-      "last_attempt": "2026-12-31T08:49:34.974405+00:00",
+      "last_attempt": "2026-12-31T17:37:51.901279+00:00",
       "last_attempt_reason": "The read operation timed out",
       "items_fetched": 0,
       "last_success": "2026-08-28T16:46:05.137089+00:00"
@@ -121,8 +136,8 @@
       "name": "EMA News & Press Releases",
       "feed_id": "eu-health",
       "status": "ok",
-      "last_attempt": "2026-12-31T08:49:34.974405+00:00",
-      "last_success": "2026-12-31T08:49:34.974405+00:00",
+      "last_attempt": "2026-12-31T17:37:51.901279+00:00",
+      "last_success": "2026-12-31T17:37:51.901279+00:00",
       "items_fetched": 13,
       "last_success_item_count": 13
     },
@@ -130,13 +145,73 @@
       "name": "EUR-Lex — Recent regulations & directives",
       "feed_id": "eur-lex",
       "status": "empty",
-      "last_attempt": "2026-12-31T08:49:34.974405+00:00",
+      "last_attempt": "2026-12-31T17:37:51.901279+00:00",
       "last_attempt_reason": "feed returned 0 entries",
-      "last_success": "2026-12-31T08:49:34.974405+00:00",
+      "last_success": "2026-12-31T17:37:51.901279+00:00",
       "items_fetched": 0
     }
   ],
   "items": [
+    {
+      "title": "Philips Azurion and Allura Systems",
+      "summary": "Previously acquired x-ray images may be mistaken for live images in some situations.",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/philips-azurion-and-allura-systems-0",
+      "published": "2026-12-31T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "Spine Guidance 5 Software",
+      "summary": "When the Copilot automatic depth stop functionality and/or the Copilot alert zone notification (Smart Zones) functionality has been enabled in the user settings, the functionality may be intermittently and unintentionally deactivated while in navigation mode. See Customer Letter for additional details including diagrams.&nbsp;",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/spine-guidance-5-software",
+      "published": "2026-12-31T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "Chemolock Admin Set, Clave Needleless Connector Extension Set",
+      "summary": "ICU Medical has identified a lot-specific issue where the drip chamber within the CSTD administration sets have the potential to leak due to a supplier molding defect. The leak will occur on the bottom base cap of the drip chamber and may appear as a crack to the user.&nbsp;",
+      "link": "https://recalls-rappels.canada.ca/en/alert-recall/chemolock-admin-set-clave-needleless-connector-extension-set",
+      "published": "2026-12-31T12:00:00+00:00",
+      "agency": "HC",
+      "region": "Canada",
+      "category": "recall",
+      "feed_id": "hc-recalls",
+      "feed_label": "Health Canada Recalls",
+      "source": "Health Canada Medical Device Recalls"
+    },
+    {
+      "title": "Animal Drug User Fees and Fee Waivers and Reductions; Draft Guidance for Industry; Availability",
+      "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry (GFI) #170 titled &quot;Animal Drug User Fees and Fee Waivers and Reductions.&quot; When finalized, this draft document will revise the existing GFI #170 (dated April 2023) by updating guidance on the types of fees the FDA is authorized to collect under the Animal Drug User Fee Act of 2003 (ADUFA), as amended by the Animal Drug User Fee Amendments of 2023, and how to request waivers…",
+      "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26622/animal-drug-user-fees-and-fee-waivers-and-reductions-draft-guidance-for-industry-availability",
+      "published": "2026-12-31T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Patient-Level Data for Drugs and Biological Products Submissions Containing Real-World Data and Real-World Evidence; Request for Information; Extension of Comment Period",
+      "summary": "The Food and Drug Administration (FDA or the Agency) is extending the comment period for the request for information (RFI) that appeared in the Federal Register of November 12, 2026. In the notice, FDA requested comments on patient-level data for drugs and biological products submissions containing real-world data and real-world evidence. The Agency is taking this action in response to requests for an extension to allow interested persons additional time to submit comments.",
+      "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26620/patient-level-data-for-drugs-and-biological-products-submissions-containing-real-world-data-and",
+      "published": "2026-12-31T05:00:00+00:00",
+      "agency": "FR",
+      "region": "United States",
+      "category": "prepub",
+      "feed_id": "federal-register",
+      "feed_label": "Federal Register",
+      "source": "Federal Register — FDA documents"
+    },
     {
       "title": "MHRA colleague recognised in 2027 New Year Honours for services to public health",
       "summary": "Dr Caroline Addey has been recognised with an MBE for her exceptional dedication to public health, supporting colleagues, inspiring future scientists and making a difference in the wider community",
@@ -234,18 +309,6 @@
       "source": "MHRA news & alerts"
     },
     {
-      "title": "Early Alert: Boston Scientific Removes WATCHMAN FLX Left Atrial Appendage Closure Device with Delivery System",
-      "summary": "Certain WATCHMAN FLX delivery sheaths may shed material fragments during use due to manufacturing issue.",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-boston-scientific-removes-watchman-flx-left-atrial-appendage-closure-device-delivery",
-      "published": "2026-12-29T05:00:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-medwatch",
-      "feed_label": "FDA MedWatch",
-      "source": "FDA MedWatch Safety Alerts"
-    },
-    {
       "title": "Determination That URSO 250 (Ursodiol) Tablet, 250 Milligrams, and URSO FORTE (Ursodiol) Tablet, 500 Milligrams, Were Not Withdrawn From Sale for Reasons of Safety or Effectiveness",
       "summary": "The Food and Drug Administration (FDA, Agency, or we) has determined that URSO 250 (ursodiol) tablet, 250 Milligrams (mg), and URSO FORTE (ursodiol) tablet, 500 mg, were not withdrawn from sale for reasons of safety or effectiveness. This determination means that FDA will not begin procedures to withdraw approval of abbreviated new drug applications (ANDAs) that refer to these drug products, and it will allow FDA to continue to approve ANDAs that refer to these products as long as they meet…",
       "link": "https://www.federalregister.gov/documents/2026/12/29/2026-26386/determination-that-urso-250-ursodiol-tablet-250-milligrams-and-urso-forte-ursodiol-tablet-500",
@@ -282,6 +345,18 @@
       "source": "Federal Register — FDA documents"
     },
     {
+      "title": "Early Alert: Boston Scientific Removes WATCHMAN FLX Left Atrial Appendage Closure Device with Delivery System",
+      "summary": "Certain WATCHMAN FLX delivery sheaths may shed material fragments during use due to manufacturing issue.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-boston-scientific-removes-watchman-flx-left-atrial-appendage-closure-device-delivery",
+      "published": "2026-12-29T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
       "title": "South Asian Food Inc. Issues Alert on Uneviscerated “Dry Silver Pomfret”",
       "summary": "South Asian Food Inc. of Maspeth, NY, is recalling its 200gm packages of “Dry Silver Pomfret” because the product was found to be uneviscerated.",
       "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
@@ -306,30 +381,6 @@
       "source": "FDA Recalls"
     },
     {
-      "title": "Early Alert: ICU Medical Updates Use Instructions for Plum Duo and Solo Precision IV Pumps",
-      "summary": "2 software workflow issues: discrepancy between patient and program parameters and premature medication delivery",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-updates-use-instructions-plum-duo-and-solo-precision-iv-pumps",
-      "published": "2026-12-28T05:00:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-medwatch",
-      "feed_label": "FDA MedWatch",
-      "source": "FDA MedWatch Safety Alerts"
-    },
-    {
-      "title": "Early Alert: Galt Medical Corporation Removes VTI Valved Tearaway Introducer",
-      "summary": "VTI Valved Tearaway Introducers manufactured by Galt may not split as intended because of a manufacturing defect.",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-galt-medical-corporation-removes-vti-valved-tearaway-introducer",
-      "published": "2026-12-28T05:00:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-medwatch",
-      "feed_label": "FDA MedWatch",
-      "source": "FDA MedWatch Safety Alerts"
-    },
-    {
       "title": "Recommendations To Reduce the Risk of Transfusion-Transmitted Malaria; Guidance for Industry; Availability",
       "summary": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a final guidance titled &quot;Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria.&quot; The guidance document provides blood establishments that collect blood and blood components with FDA's revised recommendations to reduce the risk of transfusion- transmitted malaria (TTM). Specifically, the guidance provides recommendations for donor screening, donation testing, donor deferral, and product…",
       "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26324/recommendations-to-reduce-the-risk-of-transfusion-transmitted-malaria-guidance-for-industry",
@@ -352,6 +403,30 @@
       "feed_id": "federal-register",
       "feed_label": "Federal Register",
       "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Early Alert: ICU Medical Updates Use Instructions for Plum Duo and Solo Precision IV Pumps",
+      "summary": "2 software workflow issues: discrepancy between patient and program parameters and premature medication delivery",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-updates-use-instructions-plum-duo-and-solo-precision-iv-pumps",
+      "published": "2026-12-28T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Early Alert: Galt Medical Corporation Removes VTI Valved Tearaway Introducer",
+      "summary": "VTI Valved Tearaway Introducers manufactured by Galt may not split as intended because of a manufacturing defect.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-galt-medical-corporation-removes-vti-valved-tearaway-introducer",
+      "published": "2026-12-28T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
     },
     {
       "title": "Ballerina Farm Issues Voluntary Recall on Tomato Relish and Chunky Pear & Apple Sauce Because of Possible Health Risk",
@@ -582,42 +657,6 @@
       "source": "Health Canada Medical Device Recalls"
     },
     {
-      "title": "Early Alert: Philips Issues Correction for Allura and Azurion Interventional Fluoroscopic X-Ray Systems",
-      "summary": "Various defects – including image flickering and inaccurate “Roadmap” anatomical reference – causing delay in diagnosis/treatment and/or procedural complications",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-interventional-fluoroscopic-x-ray-systems",
-      "published": "2026-12-22T05:00:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-medwatch",
-      "feed_label": "FDA MedWatch",
-      "source": "FDA MedWatch Safety Alerts"
-    },
-    {
-      "title": "Evaluation of Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks: FDA Safety Communication",
-      "summary": "The FDA is evaluating safety concerns with the use of Shark CryoGlow and Shark CryoGlow Plus LED face mask devices",
-      "link": "http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety",
-      "published": "2026-12-22T05:00:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-medwatch",
-      "feed_label": "FDA MedWatch",
-      "source": "FDA MedWatch Safety Alerts"
-    },
-    {
-      "title": "Balloon Pump Correction: Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump",
-      "summary": "The Cardiosave IABP may contain incorrectly installed capacitors that could lead to the inability to start therapy or an interruption of ongoing therapy.",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
-      "published": "2026-12-22T05:00:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-medwatch",
-      "feed_label": "FDA MedWatch",
-      "source": "FDA MedWatch Safety Alerts"
-    },
-    {
       "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Clinical Trial Enrollment Action Plans for Clinical Studies",
       "summary": "The Food and Drug Administration (FDA or we) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
       "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26069/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
@@ -714,6 +753,42 @@
       "source": "Federal Register — FDA documents"
     },
     {
+      "title": "Early Alert: Philips Issues Correction for Allura and Azurion Interventional Fluoroscopic X-Ray Systems",
+      "summary": "Various defects – including image flickering and inaccurate “Roadmap” anatomical reference – causing delay in diagnosis/treatment and/or procedural complications",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-interventional-fluoroscopic-x-ray-systems",
+      "published": "2026-12-22T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Evaluation of Safety Concerns with Shark CryoGlow and Shark CryoGlow Plus LED Face Masks: FDA Safety Communication",
+      "summary": "The FDA is evaluating safety concerns with the use of Shark CryoGlow and Shark CryoGlow Plus LED face mask devices",
+      "link": "http://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety",
+      "published": "2026-12-22T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Balloon Pump Correction: Datascope/Getinge Issues Correction for Cardiosave Hybrid Intra-Aortic Balloon Pump",
+      "summary": "The Cardiosave IABP may contain incorrectly installed capacitors that could lead to the inability to start therapy or an interruption of ongoing therapy.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-issues-correction-cardiosave-hybrid-intra-aortic-balloon",
+      "published": "2026-12-22T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
       "title": "Klein’s Naturals Issues Allergy Alert on Traces of Milk Allergen in Non-Dairy Chocolate Lentils",
       "summary": "Kleins Naturals in Brooklyn, NY is recalling their Chocolate Lentil Line because it may contain traces of milk. People who have an allergy or severe sensitivity to milk run the risk of serious or life-threatening allergic reaction if they consume these products.",
       "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
@@ -772,42 +847,6 @@
       "feed_id": "mhra-news",
       "feed_label": "MHRA News",
       "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems",
-      "summary": "Intersurgical is removing certain lots of smoothbore breathing systems that may have been manufactured with insufficient solvent to ensure a secure connection",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
-      "published": "2026-12-21T05:00:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-medwatch",
-      "feed_label": "FDA MedWatch",
-      "source": "FDA MedWatch Safety Alerts"
-    },
-    {
-      "title": "Anker Eufy Initiates Global Voluntary Recall for Select Batches of Smart Sock (Model: T8340）",
-      "summary": "Anker eufy is voluntarily recalling select batches of the T8340 Smart Sock sold globally from January 2023 through September 2026. In a select number of devices, a defect in the sock's adhesive can cause the top cover of the sensor to detach from the sensor itself and can cause a potential choking h",
-      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/anker-eufy-initiates-global-voluntary-recall-select-batches-smart-sock-model-t8340",
-      "published": "2026-12-21T05:00:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-medwatch",
-      "feed_label": "FDA MedWatch",
-      "source": "FDA MedWatch Safety Alerts"
-    },
-    {
-      "title": "Early Alert: Philips Issues Correction for Allura and Azurion Systems",
-      "summary": "The display may show previously acquired X-ray images instead of live fluoroscopy imaging when not prompted to do so – risking incorrect positioning, complications, delay in diagnosis, and/or inadequate/inappropriate treatment.",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems",
-      "published": "2026-12-21T05:00:00+00:00",
-      "agency": "FDA",
-      "region": "United States",
-      "category": "recall",
-      "feed_id": "fda-medwatch",
-      "feed_label": "FDA MedWatch",
-      "source": "FDA MedWatch Safety Alerts"
     },
     {
       "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
@@ -892,6 +931,42 @@
       "feed_id": "federal-register",
       "feed_label": "Federal Register",
       "source": "Federal Register — FDA documents"
+    },
+    {
+      "title": "Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems",
+      "summary": "Intersurgical is removing certain lots of smoothbore breathing systems that may have been manufactured with insufficient solvent to ensure a secure connection",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
+      "published": "2026-12-21T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Anker Eufy Initiates Global Voluntary Recall for Select Batches of Smart Sock (Model: T8340）",
+      "summary": "Anker eufy is voluntarily recalling select batches of the T8340 Smart Sock sold globally from January 2023 through September 2026. In a select number of devices, a defect in the sock's adhesive can cause the top cover of the sensor to detach from the sensor itself and can cause a potential choking h",
+      "link": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/anker-eufy-initiates-global-voluntary-recall-select-batches-smart-sock-model-t8340",
+      "published": "2026-12-21T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
+    },
+    {
+      "title": "Early Alert: Philips Issues Correction for Allura and Azurion Systems",
+      "summary": "The display may show previously acquired X-ray images instead of live fluoroscopy imaging when not prompted to do so – risking incorrect positioning, complications, delay in diagnosis, and/or inadequate/inappropriate treatment.",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems",
+      "published": "2026-12-21T05:00:00+00:00",
+      "agency": "FDA",
+      "region": "United States",
+      "category": "recall",
+      "feed_id": "fda-medwatch",
+      "feed_label": "FDA MedWatch",
+      "source": "FDA MedWatch Safety Alerts"
     },
     {
       "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Time and Extent Applications for Nonprescription Drug Products",
@@ -12076,66 +12151,6 @@
       "feed_id": "mhra-news",
       "feed_label": "MHRA News",
       "source": "MHRA news & alerts"
-    },
-    {
-      "title": "Guidance: Approving clinical investigations",
-      "summary": "How the MHRA decides whether to approve a clinical investigation for medical devices.",
-      "link": "https://www.gov.uk/government/publications/approving-clinical-investigations",
-      "published": "2026-07-23T12:43:33+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "postmarket",
-      "feed_id": "mhra-news",
-      "feed_label": "MHRA News",
-      "source": "MHRA news & alerts"
-    },
-    {
-      "title": "OverStitch™ Suture Cinch and Suture Cinch–Long",
-      "summary": "Boston Scientific is initiating removal of specific lots of OverStitch™ Suture Cinch and Suture Cinch-Long (collectively \"Suture Cinch\"). these devices are accessories used with the OverStitch™ Endoscopic Suturing System, OverStitch™ NXT Endoscopic Suturing System, and the X-Tack™ Endoscopic HeliX Tacking System to secure and cut the proximal end of a suture through the working channel of a gastroscope or colonoscope.During device activation, the Suture Cinch may fail to deploy the cinch…",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/overstitchtm-suture-cinch-and-suture-cinch-long",
-      "published": "2026-07-23T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "HeartSine® Samaritan® PAD SAM 350P/SAM 360P/SAM 500P - Membrane Tail",
-      "summary": "Stryker has recently identified an issue with the membrane tail, an internal component, which could cause an intermittent fault. This failure could occur at any point when the device is holding a charge in preparation to deliver therapy, while delivering a shock, or after shock delivery. The device becomes inoperable after the failure occurs.",
-      "link": "https://recalls-rappels.canada.ca/en/alert-recall/heartsiner-samaritanr-pad-sam-350psam-360psam-500p-membrane-tail",
-      "published": "2026-07-23T12:00:00+00:00",
-      "agency": "HC",
-      "region": "Canada",
-      "category": "recall",
-      "feed_id": "hc-recalls",
-      "feed_label": "Health Canada Recalls",
-      "source": "Health Canada Medical Device Recalls"
-    },
-    {
-      "title": "Class 4 Medicines Defect Notification: Neuraxpharm UK Ltd, Tuzulby prolonged-release chewable tablets, EL(26)A/36",
-      "summary": "Neuraxpharm UK Ltd has informed the MHRA of missing safety information in the Patient Information Leaflet (PIL) and Summary of Product Characteristics (SmPC) for certain batches of Tuzulby prolonged release 20mg, 30mg and 40…",
-      "link": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-neuraxpharm-uk-ltd-tuzulby-prolonged-release-chewable-tablets-el-26-a-slash-36",
-      "published": "2026-07-23T10:03:27+00:00",
-      "agency": "MHRA",
-      "region": "United Kingdom",
-      "category": "recall",
-      "feed_id": "uk-alerts",
-      "feed_label": "UK Drug & Device Alerts",
-      "source": "UK Drug & Medical Device Alerts"
-    },
-    {
-      "title": "Revocation of the Color Additive Listing for Use of Orange B on Casings or Surfaces of Frankfurters and Sausages",
-      "summary": "The Food and Drug Administration (FDA or we) is issuing an order to repeal the color additive regulation that allows for the use of Orange B for coloring the casings or surfaces of frankfurters and sausages. We have determined that the authorized use of Orange B has been abandoned, and we have concluded that this color additive regulation is outdated and unnecessary. Therefore, FDA is revoking the authorized use in food of Orange B in the color additive regulations.",
-      "link": "https://www.federalregister.gov/documents/2026/07/23/2026-14910/revocation-of-the-color-additive-listing-for-use-of-orange-b-on-casings-or-surfaces-of-frankfurters",
-      "published": "2026-07-23T04:00:00+00:00",
-      "agency": "FR",
-      "region": "United States",
-      "category": "prepub",
-      "feed_id": "federal-register",
-      "feed_label": "Federal Register",
-      "source": "Federal Register — FDA documents"
     }
   ]
 }
